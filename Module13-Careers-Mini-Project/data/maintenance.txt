@@ -1,0 +1,4 @@
+1001|2019 Ford Fusion|Engine Oil|59500|62250|5000
+1002|2017 Toyota Camry|Engine Oil|157500|160200|5000
+1003|2017 Toyota Camry|Brake Inspection|154000|160200|6000
+1004|2019 Ford Fusion|Cabin Air Filter|60000|62250|15000
