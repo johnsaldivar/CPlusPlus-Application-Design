@@ -7,12 +7,14 @@
 
 ![C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Project](https://img.shields.io/badge/Project-Inventory%20Manager-2ea44f?style=for-the-badge)
-![Module](https://img.shields.io/badge/Latest%20Module-12-blue?style=for-the-badge)
-![Progress](https://img.shields.io/badge/Progress-Module%2012%20Complete-success?style=for-the-badge)
-![Modules](https://img.shields.io/badge/Modules%20Completed-10%20of%2015-success?style=for-the-badge)
+![Module](https://img.shields.io/badge/Latest%20Module-13-blue?style=for-the-badge)
+![Progress](https://img.shields.io/badge/Progress-Module%2013%20Complete-success?style=for-the-badge)
+![Modules](https://img.shields.io/badge/Modules%20Completed-12%20of%2015-success?style=for-the-badge)
 ![Midway](https://img.shields.io/badge/Midway%20Project-Complete-success?style=for-the-badge)
 ![AI](https://img.shields.io/badge/AI-Modules%2009%20%26%2012-purple?style=for-the-badge)
-![Skipped](https://img.shields.io/badge/Modules%2010--11-Skipped%20for%20Now-lightgrey?style=for-the-badge)
+![Showcase](https://img.shields.io/badge/Showcase-Module%2011%20Complete-blueviolet?style=for-the-badge)
+![Mini%20Project](https://img.shields.io/badge/Mini%20Project-Module%2013%20Complete-success?style=for-the-badge)
+![Skipped](https://img.shields.io/badge/Module%2010-Skipped%20for%20Now-lightgrey?style=for-the-badge)
 ![GitHub](https://img.shields.io/badge/GitHub-johnsaldivar-181717?style=for-the-badge&logo=github)
 
 **Developed by [John Saldivar](https://github.com/johnsaldivar)**
@@ -84,10 +86,17 @@ The application now demonstrates:
 - High-speed bulk restock-risk scoring
 - `std::chrono` performance measurement
 - Large-scale Product simulation with `std::vector`
+- Application showcase presentation
+- Technical communication and data-flow visualization
+- Separate Vehicle Maintenance Tracker mini project
+- Persistent vehicle-maintenance records
+- Binary and keyword search in a second application
 
-Modules 9 and 12 extend the project into AI-oriented application design and
-performance-focused C++. Modules 10 and 11 are currently skipped for now and
-remain pending in the repository.
+Modules 9 and 12 extend the Inventory Manager into AI-oriented application design
+and performance-focused C++. Module 11 adds a professional 9-slide application
+showcase, and Module 13 demonstrates the ability to transfer course concepts into
+a separate Vehicle Maintenance Tracker mini project. Module 10 remains skipped
+for now and pending in the repository.
 
 ---
 
@@ -467,7 +476,10 @@ CPlusPlus-Application-Design/
 │   └── AIInventoryAssistant.cpp
 │
 ├── Module10-Future-of-AI/
+│
 ├── Module11-Application-Showcase/
+│   ├── README.md
+│   └── Inventory-Manager-Showcase.pptx
 │
 ├── Module12-Cpp-and-AI/
 │   ├── README.md
@@ -476,7 +488,19 @@ CPlusPlus-Application-Design/
 │   ├── Product.cpp
 │   ├── PerformanceAnalyzer.h
 │   └── PerformanceAnalyzer.cpp
+│
 ├── Module13-Careers-Mini-Project/
+│   ├── README.md
+│   ├── main.cpp
+│   ├── MaintenanceRecord.h
+│   ├── MaintenanceRecord.cpp
+│   ├── MaintenanceTracker.h
+│   ├── MaintenanceTracker.cpp
+│   ├── InputValidator.h
+│   ├── InputValidator.cpp
+│   └── data/
+│       └── maintenance.txt
+│
 ├── Module14-AI-Agents/
 └── Module15-Resources/
 ```
@@ -502,9 +526,9 @@ CPlusPlus-Application-Design/
 | 08 | [Input Validation & Protecting Data](./Module08-Input-Validation/) | ✅ Complete |
 | 09 | [Using AI to Expand Your Application](./Module09-AI-Application/) | ✅ Complete |
 | 10 | Future of AI | ⏭️ Skipped for Now |
-| 11 | Application Showcase | ⏭️ Skipped for Now |
+| 11 | [Showcase Your Application](./Module11-Application-Showcase/) | ✅ Complete |
 | 12 | [C++ & AI](./Module12-Cpp-and-AI/) | ✅ Complete |
-| 13 | Careers & Mini Project | ⏳ Upcoming |
+| 13 | [C++ Careers & Build Your Mini Project](./Module13-Careers-Mini-Project/) | ✅ Complete |
 | 14 | AI Agents | ⏳ Upcoming |
 | 15 | Resources | ⏳ Upcoming |
 
@@ -1542,17 +1566,55 @@ Display Recommendation
 
 ---
 
-# ⏭️ Modules 10–11 — Skipped for Now
+# ⏭️ Module 10 — Future of AI
 
-Modules 10 and 11 remain in the repository but are intentionally not marked
-complete at this time.
+Module 10 remains in the repository but is intentionally not marked complete at
+this time.
 
 ```text
-Module 10 — Future of AI           ⏭️ Skipped for Now
-Module 11 — Application Showcase   ⏭️ Skipped for Now
+Module 10 — Future of AI    ⏭️ Skipped for Now / Pending
 ```
 
-The course work currently continues from Module 9 to Module 12.
+---
+
+# ✅ Module 11 — Showcase Your Application
+
+Module 11 focuses on communicating the completed application clearly to a
+non-technical or mixed audience.
+
+A **9-slide Inventory Manager presentation** was created with:
+
+- The problem and target user
+- Key application features
+- Application data flow
+- Real program screenshots
+- A short How-to-Use guide
+- C++ concepts used
+- Challenges and lessons learned
+- Future improvements
+
+The presentation is stored at:
+
+```text
+Module11-Application-Showcase/Inventory-Manager-Showcase.pptx
+```
+
+### Completed
+
+- [x] 9-slide presentation created
+- [x] Problem and target user explained
+- [x] Key features documented
+- [x] Data-flow diagram included
+- [x] Application screenshots included
+- [x] How-to-use guide included
+- [x] C++ concepts documented
+- [x] Challenges and lessons learned included
+- [x] Future improvements included
+- [x] Presentation visually reviewed
+- [x] Module 11 uploaded to GitHub
+- [x] Module 11 completed
+
+➡️ **[View Module 11](./Module11-Application-Showcase/)**
 
 ---
 
@@ -1628,11 +1690,59 @@ Elapsed Time / Throughput
 
 ---
 
+# ✅ Module 13 — C++ Careers & Build Your Mini Project
+
+Module 13 applies course concepts to a separate portfolio application:
+
+> **Vehicle Maintenance Tracker**
+
+The mini project combines C++ fundamentals, object-oriented design, input
+validation, searching, and persistent file storage into one functioning
+application.
+
+Key features include:
+
+- Menu-driven application flow
+- Multi-file classes and functions
+- `std::vector` data storage
+- Persistent `maintenance.txt` file storage
+- Validated numeric and text input
+- Binary search by maintenance ID
+- Case-insensitive keyword search
+- Sorted record insertion
+- Mileage updates
+- Automatic `OK`, `DUE SOON`, and `OVERDUE` maintenance status
+
+The project demonstrates concepts from Modules 2, 3, 5, 6, 7, 8, the Midway
+Project, and Module 13.
+
+### Completed
+
+- [x] Vehicle Maintenance Tracker created
+- [x] Menu and functions implemented
+- [x] Data storage implemented
+- [x] Input validation implemented
+- [x] Binary search implemented
+- [x] Keyword search implemented
+- [x] Classes and encapsulation implemented
+- [x] Persistent file I/O implemented
+- [x] Original maintenance-status feature implemented
+- [x] Program compiled successfully
+- [x] Program fully tested
+- [x] Saved records reload correctly
+- [x] Module 13 uploaded to GitHub
+- [x] Module 13 completed
+
+➡️ **[View Module 13](./Module13-Careers-Mini-Project/)**
+
+---
+
 # 🧩 Current Application Architecture
 
-After Modules 1–9, the Midway Project, and Module 12, the Inventory Manager now
-combines application flow, validation, permissions, persistence, AI-oriented
-features, and performance analysis.
+After Modules 1–9 and Module 12, the Inventory Manager combines application flow,
+validation, permissions, persistence, AI-oriented features, and performance
+analysis. Module 11 documents that system through a professional showcase, while
+Module 13 adds a separate Vehicle Maintenance Tracker portfolio application.
 
 ```text
                               INVENTORY MANAGER
@@ -1656,8 +1766,10 @@ features, and performance analysis.
 ```
 
 The Midway Project adds dynamic memory and persistent file storage. Module 9
-adds an AI-oriented recommendation layer, while Module 12 demonstrates where
-C++ performance becomes valuable at larger scale.
+adds an AI-oriented recommendation layer, Module 11 communicates the application
+through a presentation, Module 12 demonstrates where C++ performance becomes
+valuable at larger scale, and Module 13 applies the same course skills to a
+second working application.
 
 ---
 
@@ -1705,13 +1817,23 @@ Module 09
 AI Restock Recommendation Prototype
         │
         ▼
-Modules 10–11
+Module 10
 Skipped for Now / Pending
+        │
+        ▼
+Module 11
+Application Showcase
+9-Slide Presentation
         │
         ▼
 Module 12
 C++ & AI Performance Layer
 250K-Record Benchmark
+        │
+        ▼
+Module 13
+Vehicle Maintenance Tracker
+Mini Project + File Persistence
 ```
 
 ---
@@ -1812,7 +1934,7 @@ Typical Git workflow:
 
 ```bash
 git add .
-git commit -m "Complete Module 12 C++ and AI performance feature"
+git commit -m "Complete Module 13 Vehicle Maintenance Tracker"
 git push
 ```
 
@@ -1862,6 +1984,13 @@ Performance Risk Scoring
 250,000-Record Benchmark
 std::chrono Timing
 Throughput Calculation
+Presentation Visual QA
+Application Showcase Review
+Vehicle Maintenance File Loading
+Vehicle Maintenance File Saving
+Vehicle Maintenance Binary Search
+Vehicle Maintenance Keyword Search
+Vehicle Maintenance Status Calculation
 Runtime Behavior
 ```
 
@@ -1927,12 +2056,37 @@ main.cpp Product.cpp InventorySystem.cpp AIInventoryAssistant.cpp \
 -o inventory_manager
 ```
 
+## Module 11
+
+Presentation file:
+
+```text
+Inventory-Manager-Showcase.pptx
+```
+
+The presentation contains 9 slides and can be opened in PowerPoint,
+Google Slides, or imported into Canva.
+
 ## Module 12
 
 ```bash
 g++ -std=c++17 -Wall -Wextra -pedantic \
 main.cpp Product.cpp PerformanceAnalyzer.cpp \
 -o inventory_manager
+```
+
+## Module 13
+
+```bash
+g++ -std=c++17 -Wall -Wextra -pedantic \
+main.cpp MaintenanceRecord.cpp MaintenanceTracker.cpp InputValidator.cpp \
+-o vehicle_maintenance_tracker
+```
+
+The program reads and writes:
+
+```text
+data/maintenance.txt
 ```
 
 ## Midway Project
@@ -2059,17 +2213,27 @@ AI Recommendation Prototype
 Validated AI Results
         │
         ▼
+Application Showcase
+        │
+        ▼
 C++ Performance Analysis
         │
         ▼
 Large-Scale Benchmarking
+        │
+        ▼
+Vehicle Maintenance Mini Project
+        │
+        ▼
+Persistent Maintenance Storage
 ```
 
 The Midway Project demonstrates how the concepts introduced throughout the
 first eight modules can work together inside one larger application. Module 9
-adds AI-oriented application architecture, and Module 12 demonstrates how C++
-can support performance-critical AI and large-scale computation. Modules 10 and
-11 remain skipped for now/pending.
+adds AI-oriented application architecture, Module 11 showcases the application,
+Module 12 demonstrates performance-critical C++, and Module 13 proves those
+skills can be transferred into a second functioning application. Module 10
+remains skipped for now/pending.
 
 ---
 
@@ -2090,11 +2254,12 @@ Module 07:     Complete
 Module 08:     Complete
 Module 09:     Complete
 Module 10:     Skipped for Now / Pending
-Module 11:     Skipped for Now / Pending
+Module 11:     Complete
 Module 12:     Complete
+Module 13:     Complete
 
-Modules Done:  10 / 15
-Latest Module: Module 12
+Modules Done:  12 / 15
+Latest Module: Module 13
 
 Module 09:
 AI Feature:           Restock Recommendation Assistant
@@ -2116,12 +2281,30 @@ Input Validation:     Implemented
 output.pdf:            Complete
 Status:               Complete
 
+Module 11:
+Presentation:         9 Slides
+Screenshots:          Included
+Data Flow:            Included
+How-To Guide:         Included
+Visual QA:            Passed
+Status:               Complete
+
 Module 12:
 Research System:      llama.cpp
 Performance Feature:  Bulk Restock-Risk Scoring
 Benchmark:            250,000 Product Records
 std::chrono:          Implemented
 Throughput:           Calculated
+Final Testing:        Passed
+Status:               Complete
+
+Module 13:
+Mini Project:         Vehicle Maintenance Tracker
+Data Storage:         Vector + Text File
+Binary Search:        Implemented
+Keyword Search:       Implemented
+Input Validation:     Implemented
+Persistent Storage:   Passed
 Final Testing:        Passed
 Status:               Complete
 
@@ -2153,8 +2336,11 @@ Development:   Active
 - ✅ [Module 08 — Input Validation & Protecting Data](./Module08-Input-Validation/)
 - ✅ [Module 09 — Using AI to Expand Your Application](./Module09-AI-Application/)
 - ⏭️ Module 10 — Future of AI — Skipped for Now
-- ⏭️ Module 11 — Application Showcase — Skipped for Now
+- ✅ [Module 11 — Showcase Your Application](./Module11-Application-Showcase/)
 - ✅ [Module 12 — C++ & AI](./Module12-Cpp-and-AI/)
+- ✅ [Module 13 — C++ Careers & Build Your Mini Project](./Module13-Careers-Mini-Project/)
+- ⏳ Module 14 — AI Agents — Upcoming
+- ⏳ Module 15 — Resources — Upcoming
 - 🎓 [Midway Project — Inventory Management System](./Midterm/)
 
 ---
@@ -2168,14 +2354,18 @@ Development:   Active
 **John Saldivar**
 
 ![C++](https://img.shields.io/badge/C%2B%2B-Application%20Development-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Modules](https://img.shields.io/badge/Modules%20Completed-10%20of%2015-success?style=for-the-badge)
-![Latest](https://img.shields.io/badge/Latest%20Module-12-blue?style=for-the-badge)
+![Modules](https://img.shields.io/badge/Modules%20Completed-12%20of%2015-success?style=for-the-badge)
+![Latest](https://img.shields.io/badge/Latest%20Module-13-blue?style=for-the-badge)
 ![AI](https://img.shields.io/badge/AI-Restock%20%2B%20Performance-purple?style=for-the-badge)
 ![Midway](https://img.shields.io/badge/Midway%20Project-Complete-success?style=for-the-badge)
 ![AI](https://img.shields.io/badge/AI-Modules%2009%20%26%2012-purple?style=for-the-badge)
-![Skipped](https://img.shields.io/badge/Modules%2010--11-Skipped%20for%20Now-lightgrey?style=for-the-badge)
+![Showcase](https://img.shields.io/badge/Showcase-Module%2011%20Complete-blueviolet?style=for-the-badge)
+![Mini%20Project](https://img.shields.io/badge/Mini%20Project-Module%2013%20Complete-success?style=for-the-badge)
+![Skipped](https://img.shields.io/badge/Module%2010-Skipped%20for%20Now-lightgrey?style=for-the-badge)
 ![Search](https://img.shields.io/badge/Search-Binary%20Search-orange?style=for-the-badge)
 ![Benchmark](https://img.shields.io/badge/Benchmark-250K%20Records-success?style=for-the-badge)
+![Showcase](https://img.shields.io/badge/Showcase-9%20Slides-blueviolet?style=for-the-badge)
+![Mini%20Project](https://img.shields.io/badge/Mini%20Project-Vehicle%20Maintenance-success?style=for-the-badge)
 ![GitHub](https://img.shields.io/badge/Version%20Control-GitHub-181717?style=for-the-badge&logo=github)
 
 **Build → Test → Improve → Connect**
