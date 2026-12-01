@@ -9,7 +9,7 @@
 [![Project](https://img.shields.io/badge/Mini%20Project-Vehicle%20Maintenance%20Tracker-2ea44f?style=for-the-badge)](#)
 [![Search](https://img.shields.io/badge/Search-Binary%20%2B%20Keyword-orange?style=for-the-badge)](#)
 [![Storage](https://img.shields.io/badge/Storage-Text%20File-purple?style=for-the-badge)](#)
-[![Status](https://img.shields.io/badge/Status-Ready%20for%20Upload-blue?style=for-the-badge)](#)
+[![Status](https://img.shields.io/badge/Status-Complete-success?style=for-the-badge)](#)
 
 **Author:** [John Saldivar](https://github.com/johnsaldivar)
 
@@ -623,8 +623,29 @@ The following were tested successfully.
 - [x] Persistence tested
 - [x] Program compiled successfully
 - [x] Program tested successfully
-- [ ] Module 13 files uploaded to GitHub
-- [ ] Module 13 completed in repository
+- [x] Module 13 files uploaded to GitHub
+- [x] Module 13 completed in repository
+
+---
+
+# 🎉 Module 13 Status
+
+```text
+Module:                  13
+Topic:                   C++ Careers & Build Your Mini Project
+Application:             Vehicle Maintenance Tracker
+
+Build:                   Successful
+Testing:                 Passed
+Invalid Input Testing:   Passed
+Binary Search:           Passed
+Keyword Search:          Passed
+File Persistence:        Passed
+Mileage Status Logic:    Passed
+
+GitHub Upload:           Complete
+Status:                  ✅ Complete
+```
 
 ---
 
@@ -737,6 +758,7 @@ Possible future features include:
 ![Storage](https://img.shields.io/badge/Storage-File%20I%2FO-purple?style=for-the-badge)
 ![Search](https://img.shields.io/badge/Search-Binary%20%2B%20Keyword-orange?style=for-the-badge)
 ![Validation](https://img.shields.io/badge/Input-Validated-success?style=for-the-badge)
+![Status](https://img.shields.io/badge/Module-Complete-success?style=for-the-badge)
 
 **Build → Test → Improve → Connect**
 
