@@ -9,12 +9,12 @@
 ![Project](https://img.shields.io/badge/Project-Inventory%20Manager-2ea44f?style=for-the-badge)
 ![Module](https://img.shields.io/badge/Latest%20Module-13-blue?style=for-the-badge)
 ![Progress](https://img.shields.io/badge/Progress-Module%2013%20Complete-success?style=for-the-badge)
-![Modules](https://img.shields.io/badge/Modules%20Completed-12%20of%2015-success?style=for-the-badge)
+![Modules](https://img.shields.io/badge/Modules%20Completed-13%20of%2015-success?style=for-the-badge)
 ![Midway](https://img.shields.io/badge/Midway%20Project-Complete-success?style=for-the-badge)
 ![AI](https://img.shields.io/badge/AI-Modules%2009%20%26%2012-purple?style=for-the-badge)
 ![Showcase](https://img.shields.io/badge/Showcase-Module%2011%20Complete-blueviolet?style=for-the-badge)
 ![Mini%20Project](https://img.shields.io/badge/Mini%20Project-Module%2013%20Complete-success?style=for-the-badge)
-![Skipped](https://img.shields.io/badge/Module%2010-Skipped%20for%20Now-lightgrey?style=for-the-badge)
+![Future](https://img.shields.io/badge/Module%2010-Future%20Plan%20Complete-purple?style=for-the-badge)
 ![GitHub](https://img.shields.io/badge/GitHub-johnsaldivar-181717?style=for-the-badge&logo=github)
 
 **Developed by [John Saldivar](https://github.com/johnsaldivar)**
@@ -82,6 +82,9 @@ The application now demonstrates:
 - Dynamic memory and pointer-based storage in the Midway Project
 - Mock AI restock recommendations
 - Structured AI-result validation
+- Five-year AI-assisted application development plan
+- Human-vs-AI responsibility planning
+- Future development workflow and verification strategy
 - C++ performance benchmarking
 - High-speed bulk restock-risk scoring
 - `std::chrono` performance measurement
@@ -92,11 +95,11 @@ The application now demonstrates:
 - Persistent vehicle-maintenance records
 - Binary and keyword search in a second application
 
-Modules 9 and 12 extend the Inventory Manager into AI-oriented application design
-and performance-focused C++. Module 11 adds a professional 9-slide application
-showcase, and Module 13 demonstrates the ability to transfer course concepts into
-a separate Vehicle Maintenance Tracker mini project. Module 10 remains skipped
-for now and pending in the repository.
+Modules 9, 10, and 12 extend the project into AI-oriented application design,
+future development planning, and performance-focused C++. Module 11 adds a
+professional 9-slide application showcase, while Module 13 demonstrates the
+ability to transfer course concepts into a separate Vehicle Maintenance Tracker
+mini project.
 
 ---
 
@@ -476,6 +479,8 @@ CPlusPlus-Application-Design/
 │   └── AIInventoryAssistant.cpp
 │
 ├── Module10-Future-of-AI/
+│   ├── README.md
+│   └── main.cpp
 │
 ├── Module11-Application-Showcase/
 │   ├── README.md
@@ -525,7 +530,7 @@ CPlusPlus-Application-Design/
 | 07 | [Security, Roles & Binary Search](./Module07-Security-Search/) | ✅ Complete |
 | 08 | [Input Validation & Protecting Data](./Module08-Input-Validation/) | ✅ Complete |
 | 09 | [Using AI to Expand Your Application](./Module09-AI-Application/) | ✅ Complete |
-| 10 | Future of AI | ⏭️ Skipped for Now |
+| 10 | [The Future of Application Development with AI](./Module10-Future-of-AI/) | ✅ Complete |
 | 11 | [Showcase Your Application](./Module11-Application-Showcase/) | ✅ Complete |
 | 12 | [C++ & AI](./Module12-Cpp-and-AI/) | ✅ Complete |
 | 13 | [C++ Careers & Build Your Mini Project](./Module13-Careers-Mini-Project/) | ✅ Complete |
@@ -1566,14 +1571,50 @@ Display Recommendation
 
 ---
 
-# ⏭️ Module 10 — Future of AI
+# ✅ Module 10 — The Future of Application Development with AI
 
-Module 10 remains in the repository but is intentionally not marked complete at
-this time.
+Module 10 explores how AI may change software development while keeping human
+developers responsible for architecture, security, verification, and important
+technical decisions.
+
+The assignment imagines the Inventory Manager **five years from now** and
+identifies three tasks AI could help automate:
 
 ```text
-Module 10 — Future of AI    ⏭️ Skipped for Now / Pending
+1. Demand forecasting and restock recommendations
+2. Natural-language inventory search and summaries
+3. Automated testing, anomaly detection, and maintenance assistance
 ```
+
+Two responsibilities remain with human developers:
+
+```text
+1. Security, privacy, permissions, and approval of sensitive changes
+2. System architecture, business rules, and final verification
+```
+
+The module also includes the course's eight-step future workflow:
+
+```text
+Define → Design → Ask AI → Implement → Test
+       → Review Security → Improve → Deploy & Monitor
+```
+
+### Completed
+
+- [x] Five-year application vision created
+- [x] Three AI-assisted tasks identified
+- [x] Two human-owned responsibilities identified
+- [x] Reasoning documented for all responsibilities
+- [x] Future development workflow documented
+- [x] Module connected to the Inventory Manager
+- [x] C++ prototype created
+- [x] Program compiled successfully
+- [x] Program fully tested
+- [x] Module 10 uploaded to GitHub
+- [x] Module 10 completed
+
+➡️ **[View Module 10](./Module10-Future-of-AI/)**
 
 ---
 
@@ -1818,7 +1859,8 @@ AI Restock Recommendation Prototype
         │
         ▼
 Module 10
-Skipped for Now / Pending
+Future of My Application Plan
+AI Assistance + Human Responsibility
         │
         ▼
 Module 11
@@ -2056,6 +2098,24 @@ main.cpp Product.cpp InventorySystem.cpp AIInventoryAssistant.cpp \
 -o inventory_manager
 ```
 
+## Module 10
+
+```bash
+g++ -std=c++17 -Wall -Wextra -pedantic main.cpp -o future_application_plan
+```
+
+### macOS / Linux
+
+```bash
+./future_application_plan
+```
+
+### Windows
+
+```bash
+future_application_plan.exe
+```
+
 ## Module 11
 
 Presentation file:
@@ -2230,10 +2290,10 @@ Persistent Maintenance Storage
 
 The Midway Project demonstrates how the concepts introduced throughout the
 first eight modules can work together inside one larger application. Module 9
-adds AI-oriented application architecture, Module 11 showcases the application,
-Module 12 demonstrates performance-critical C++, and Module 13 proves those
-skills can be transferred into a second functioning application. Module 10
-remains skipped for now/pending.
+adds AI-oriented application architecture, Module 10 documents a five-year
+AI-assisted development plan, Module 11 showcases the application, Module 12
+demonstrates performance-critical C++, and Module 13 proves those skills can be
+transferred into a second functioning application.
 
 ---
 
@@ -2253,12 +2313,12 @@ Module 06:     Complete
 Module 07:     Complete
 Module 08:     Complete
 Module 09:     Complete
-Module 10:     Skipped for Now / Pending
+Module 10:     Complete
 Module 11:     Complete
 Module 12:     Complete
 Module 13:     Complete
 
-Modules Done:  12 / 15
+Modules Done:  13 / 15
 Latest Module: Module 13
 
 Module 09:
@@ -2266,6 +2326,16 @@ AI Feature:           Restock Recommendation Assistant
 Prototype:            Mock AI
 Result Validation:    Implemented
 Architecture:         Documented
+Status:               Complete
+
+Module 10:
+Future Plan:          Complete
+Five-Year Vision:     Documented
+AI Tasks:             3 Identified
+Human Tasks:          2 Identified
+Workflow:             8 Steps Included
+C++ Prototype:        Tested
+Final Testing:        Passed
 Status:               Complete
 
 Midway Project:
@@ -2335,7 +2405,7 @@ Development:   Active
 - ✅ [Module 07 — Security, Roles & Binary Search](./Module07-Security-Search/)
 - ✅ [Module 08 — Input Validation & Protecting Data](./Module08-Input-Validation/)
 - ✅ [Module 09 — Using AI to Expand Your Application](./Module09-AI-Application/)
-- ⏭️ Module 10 — Future of AI — Skipped for Now
+- ✅ [Module 10 — The Future of Application Development with AI](./Module10-Future-of-AI/)
 - ✅ [Module 11 — Showcase Your Application](./Module11-Application-Showcase/)
 - ✅ [Module 12 — C++ & AI](./Module12-Cpp-and-AI/)
 - ✅ [Module 13 — C++ Careers & Build Your Mini Project](./Module13-Careers-Mini-Project/)
@@ -2354,14 +2424,14 @@ Development:   Active
 **John Saldivar**
 
 ![C++](https://img.shields.io/badge/C%2B%2B-Application%20Development-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Modules](https://img.shields.io/badge/Modules%20Completed-12%20of%2015-success?style=for-the-badge)
+![Modules](https://img.shields.io/badge/Modules%20Completed-13%20of%2015-success?style=for-the-badge)
 ![Latest](https://img.shields.io/badge/Latest%20Module-13-blue?style=for-the-badge)
 ![AI](https://img.shields.io/badge/AI-Restock%20%2B%20Performance-purple?style=for-the-badge)
 ![Midway](https://img.shields.io/badge/Midway%20Project-Complete-success?style=for-the-badge)
 ![AI](https://img.shields.io/badge/AI-Modules%2009%20%26%2012-purple?style=for-the-badge)
 ![Showcase](https://img.shields.io/badge/Showcase-Module%2011%20Complete-blueviolet?style=for-the-badge)
 ![Mini%20Project](https://img.shields.io/badge/Mini%20Project-Module%2013%20Complete-success?style=for-the-badge)
-![Skipped](https://img.shields.io/badge/Module%2010-Skipped%20for%20Now-lightgrey?style=for-the-badge)
+![Future](https://img.shields.io/badge/Module%2010-Future%20Plan%20Complete-purple?style=for-the-badge)
 ![Search](https://img.shields.io/badge/Search-Binary%20Search-orange?style=for-the-badge)
 ![Benchmark](https://img.shields.io/badge/Benchmark-250K%20Records-success?style=for-the-badge)
 ![Showcase](https://img.shields.io/badge/Showcase-9%20Slides-blueviolet?style=for-the-badge)
