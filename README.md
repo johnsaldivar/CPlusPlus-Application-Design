@@ -1,23 +1,18 @@
 <div align="center">
 
-# 💻 C++ Application Design
+# 🤖 Module 14 — C++ & AI Agents
 
-### 📦 Inventory Manager
-### Course Projects & Application Development Portfolio
+### 📦 Inventory Manager — Inventory Operations AI Agent
 
-![C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Project](https://img.shields.io/badge/Project-Inventory%20Manager-2ea44f?style=for-the-badge)
-![Module](https://img.shields.io/badge/Latest%20Module-13-blue?style=for-the-badge)
-![Progress](https://img.shields.io/badge/Progress-Module%2013%20Complete-success?style=for-the-badge)
-![Modules](https://img.shields.io/badge/Modules%20Completed-13%20of%2015-success?style=for-the-badge)
-![Midway](https://img.shields.io/badge/Midway%20Project-Complete-success?style=for-the-badge)
-![AI](https://img.shields.io/badge/AI-Modules%2009%20%26%2012-purple?style=for-the-badge)
-![Showcase](https://img.shields.io/badge/Showcase-Module%2011%20Complete-blueviolet?style=for-the-badge)
-![Mini%20Project](https://img.shields.io/badge/Mini%20Project-Module%2013%20Complete-success?style=for-the-badge)
-![Future](https://img.shields.io/badge/Module%2010-Future%20Plan%20Complete-purple?style=for-the-badge)
-![GitHub](https://img.shields.io/badge/GitHub-johnsaldivar-181717?style=for-the-badge&logo=github)
+[![Module](https://img.shields.io/badge/Module-14-4C8BF5?style=for-the-badge)](./)
+[![Language](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org/)
+[![Industry](https://img.shields.io/badge/Industry-Business%20%2F%20Inventory-success?style=for-the-badge)](#)
+[![Agent](https://img.shields.io/badge/AI%20Agent-Inventory%20Operations-purple?style=for-the-badge)](#)
+[![Oversight](https://img.shields.io/badge/Human%20Approval-Required-orange?style=for-the-badge)
+![Status](https://img.shields.io/badge/Module-Complete-success?style=for-the-badge)](#)
+[![Status](https://img.shields.io/badge/Status-Complete-success?style=for-the-badge)](#)
 
-**Developed by [John Saldivar](https://github.com/johnsaldivar)**
+**Author:** [John Saldivar](https://github.com/johnsaldivar)
 
 **Build → Test → Improve → Connect**
 
@@ -25,2393 +20,864 @@
 
 ---
 
-## 📖 About This Repository
+# 📖 Overview
 
-This repository contains my coursework, programming assignments, and
-application development work for my **C++ Application Design** course.
+Module 14 explores **AI agents** and how C++ can participate in an agent-based
+system.
 
-Throughout the course, I am developing a C++ application while learning
-new programming concepts and applying them to the project as it grows.
+An AI agent can interpret a goal, inspect available data, choose tools or
+operations, take safe actions, check results, and ask a human for approval when
+appropriate.
 
-Rather than treating every assignment as an unrelated program, this
-repository documents the development of one larger application and the
-skills introduced throughout each module.
+For this assignment, the selected industry is:
 
-My semester project is an **Inventory Manager**.
+> **Business / Inventory Operations**
 
----
+The Inventory Manager is expanded with a prototype:
 
-## 👨‍💻 Developer
+> **Inventory Operations AI Agent**
 
-**John Saldivar**
+The agent can inspect inventory, identify low-stock Products, calculate a
+proposed reorder quantity, estimate cost, and prepare a recommendation.
 
-- GitHub: [@johnsaldivar](https://github.com/johnsaldivar)
-- Repository: [CPlusPlus-Application-Design](https://github.com/johnsaldivar/CPlusPlus-Application-Design)
-
----
-
-# 📦 Inventory Manager
-
-## 🚀 Project Overview
-
-The **Inventory Manager** is a command-line C++ application designed to
-manage inventory records.
-
-The project begins with fundamental C++ concepts and continues to grow
-into a more organized and functional application as new topics are
-introduced throughout the course.
-
-The application now demonstrates:
-
-- Inventory records
-- External dataset integration
-- CSV processing
-- Arrays and pointers
-- Functions and headers
-- Classes and objects
-- Encapsulation
-- Inheritance
-- Role-based permissions
-- Sorted records
-- Binary search
-- Input validation
-- Required-field and range checking
-- Date-format validation
-- Duplicate-SKU protection
-- File I/O and persistent text-file storage
-- Dynamic memory and pointer-based storage in the Midway Project
-- Mock AI restock recommendations
-- Structured AI-result validation
-- Five-year AI-assisted application development plan
-- Human-vs-AI responsibility planning
-- Future development workflow and verification strategy
-- C++ performance benchmarking
-- High-speed bulk restock-risk scoring
-- `std::chrono` performance measurement
-- Large-scale Product simulation with `std::vector`
-- Application showcase presentation
-- Technical communication and data-flow visualization
-- Separate Vehicle Maintenance Tracker mini project
-- Persistent vehicle-maintenance records
-- Binary and keyword search in a second application
-
-Modules 9, 10, and 12 extend the project into AI-oriented application design,
-future development planning, and performance-focused C++. Module 11 adds a
-professional 9-slide application showcase, while Module 13 demonstrates the
-ability to transfer course concepts into a separate Vehicle Maintenance Tracker
-mini project.
+The agent can perform safe analytical work automatically, but it must stop and
+ask a human before an action would spend money or permanently change inventory.
 
 ---
 
-# 🎯 Project Goals
+# ✅ Assignment Requirements
 
-The Inventory Manager is being developed incrementally throughout the
-semester.
-
-The project is intended to demonstrate:
-
-- C++ fundamentals
-- Variables and data types
-- Console input and output
-- Menu-driven application flow
-- Functions
-- Arrays
-- Pointers
-- External datasets
-- CSV file input
-- Records
-- Structures
-- Header files
-- Multi-file application design
-- Classes
-- Objects
-- Constructors
-- Encapsulation
-- Getters and setters
-- The `this` pointer
-- Object life cycles
-- Inheritance
-- Polymorphic interfaces
-- Access modifiers
-- Role-based permissions
-- Sorted records
-- Binary search
-- Data structures
-- Searching and algorithms
-- File and long-term data storage
-- Input validation
-- Memory management
-- Security concepts
-- Database concepts
-- Artificial intelligence concepts
-- AI feature prototyping
-- AI result validation
-- Performance benchmarking
-- `std::chrono` timing
-- Efficient `std::vector` usage
-- Large-scale inventory simulation
-- Version control using Git and GitHub
+| Assignment Requirement | Inventory Operations AI Agent |
+|---|---|
+| Choose one industry | Business / Inventory Operations |
+| Explain the agent goal | Monitor stock and prepare safe restock proposals |
+| Explain information access | SKU, Product name, quantity, reorder point, target stock, unit price |
+| Explain available tools | Inventory lookup, low-stock scanner, reorder calculator, cost calculator |
+| Explain agent actions | Read, analyze, calculate, recommend |
+| Explain human approval | Required before spending or changing inventory |
+| Demonstrate agent loop | Goal → Data → Tool → Action → Result → Human |
+| Connect to C++ | Classes, vectors, structures, functions, control flow |
 
 ---
 
-# ✨ Planned & Implemented Features
+# 🏢 Selected Industry
 
-The Inventory Manager currently includes or will eventually include:
+## Business / Inventory Operations
 
-- ➕ Add inventory items
-- 📋 View inventory records
-- 🔎 Search inventory records
-- ✏️ Update existing items
-- 🗑️ Remove inventory records
-- 🔢 Track item quantities
-- 🏷️ Organize products
-- 💲 Store pricing information
-- 🧮 Calculate inventory value
-- 📊 Work with multiple records
-- 🌐 Import external datasets
-- 📄 Read data from CSV files
-- 🧱 Represent inventory using classes
-- 🔒 Protect object data through encapsulation
-- 🔎 Access data through getters
-- ✏️ Modify data through setters
-- 👑 Support Admin permissions
-- 👤 Support Regular User permissions
-- 🔐 Restrict actions according to role
-- 🔢 Maintain records in sorted order
-- 🔍 Search efficiently using binary search
-- ✅ Validate user input
-- 🧾 Validate required fields, ranges, and dates
-- 🚫 Reject duplicate SKUs
-- 💾 Save inventory data to a text file
-- 📂 Load previously stored inventory
-- 🧠 Demonstrate dynamic memory and pointer-based storage
-- 🗃️ Explore database-backed storage
-- 🤖 Explore AI functionality where appropriate
-
----
-
-# 🧠 Skills & Concepts
-
-## Core C++
-
-Concepts demonstrated include:
-
-- `main()`
-- Variables
-- Data types
-- Strings
-- Integers
-- Floating-point numbers
-- Characters
-- Booleans
-- `cin`
-- `cout`
-- Conditional logic
-- `switch/case`
-- Loops
-- Functions
-- Arrays
-- Pointers
-- Structures
-- Header files
-- Classes
-- Objects
-- Dynamic memory
-- `new[]` / `delete[]`
-- `sizeof()`
-- File streams
-
----
-
-## Object-Oriented Programming
-
-The Inventory Manager now demonstrates:
-
-- Classes
-- Objects
-- Private data members
-- Protected data members
-- Public interfaces
-- Constructors
-- Getters
-- Setters
-- Encapsulation
-- The `this` pointer
-- Object life cycles
-- Base classes
-- Derived classes
-- Inheritance
-- Virtual functions
-- Shared interfaces
-
-Module 7 extends object-oriented design through:
+Inventory management is a good fit for an AI agent because businesses may need
+to continually answer questions such as:
 
 ```text
-User
- ├── Admin
- └── RegularUser
+Which Products are running low?
+How many units should be reordered?
+What would the reorder cost?
+Which Products need attention first?
+Should the proposed action actually be approved?
 ```
 
----
-
-## Algorithms & Searching
-
-The project now includes:
-
-- Sorted arrays
-- Unique identifiers
-- Sorted insertion
-- Binary search
-- Record lookup
-- Not-found handling
-- Record deletion
-
-Products are maintained in ascending SKU order so that binary search can
-be used correctly.
+An agent can automate repetitive analysis while leaving financial and permanent
+business decisions under human control.
 
 ---
 
-## Data & File Processing
+# 🎯 Agent Goal
 
-The project includes experience with:
+The Inventory Operations AI Agent has one primary goal:
 
-- Arrays
-- Parallel arrays
-- Pointers
-- Memory addresses
-- External datasets
-- Kaggle datasets
-- CSV files
-- `ifstream`
-- `ofstream`
-- `getline()`
-- String parsing
-- `stoi()`
-- `stod()`
-- Text-file persistence
-- `inventory.txt`
-- Product records
-- Product objects
-- Dynamic Product arrays
-- Pointer access to dynamically allocated storage
+> **Review inventory levels and prepare safe restock recommendations without
+> making sensitive business decisions on its own.**
 
----
-
-## Input Validation & Data Protection
-
-Module 8 adds a reusable validation layer before data is accepted by the
-Inventory Manager.
-
-The application now validates:
-
-- Role selections
-- Menu selections
-- Integer input
-- Decimal input
-- Numeric ranges
-- Required Product names
-- Product-name length
-- SKU uniqueness
-- `MM/DD/YYYY` date formatting
-- Real calendar dates
-- Leap years
-
-Invalid values are rejected with a useful message and the user is allowed
-to try again.
-
----
-
-## Midway Project Concepts
-
-The separate **Midway Project** builds on Modules 1–8 and demonstrates the
-required course concepts in one integrated Inventory Management System.
-
-It includes:
-
-- Data types and data sizes
-- Strings
-- Arrays
-- Pointers
-- Dynamic memory
-- Binary search
-- Classes
-- File I/O
-- Persistent `inventory.txt` storage
-- Input validation
-- Admin and Regular User permissions
-
-The Midway Project is stored separately in the repository under:
+The agent can automatically:
 
 ```text
-Midterm/
+Inspect Inventory
+       │
+       ▼
+Find Low Stock
+       │
+       ▼
+Calculate Reorder Quantity
+       │
+       ▼
+Estimate Cost
+       │
+       ▼
+Prepare Recommendation
 ```
 
+The agent must then stop before performing a sensitive action.
+
 ---
 
-## Security & Permissions
+# 📊 Information the Agent Can Access
 
-Module 7 introduces basic role-based authorization.
-
-The application now has:
+For each Product, the agent can read:
 
 ```text
-Admin
- ├── View Records
- ├── Search Records
- ├── Add Records
- └── Delete Records
-
-Regular User
- ├── View Records
- ├── Search Records
- ├── Add Records     ❌
- └── Delete Records  ❌
-```
-
-This demonstrates how applications can restrict functionality according
-to a user's assigned role.
-
----
-
-## Developer Workflow
-
-This repository documents the software-development workflow used
-throughout the course:
-
-- Git
-- GitHub
-- Repositories
-- Files and folders
-- Commits
-- Push
-- Version control
-- Compilation
-- Testing
-- Debugging
-- Revision
-- Documentation
-- Project organization
-- Public portfolio development
-
----
-
-# 📁 Repository Structure
-
-```text
-CPlusPlus-Application-Design/
-│
-├── README.md
-│
-├── Module01-Setup/
-│   ├── README.md
-│   └── setup_check.cpp
-│
-├── Module02-Variables/
-│   ├── README.md
-│   └── inventory_manager.cpp
-│
-├── Module03-Datasets-Arrays-Pointers/
-│   ├── README.md
-│   └── inventory_welcome.cpp
-│
-├── Module04-Functions-Headers/
-│   ├── README.md
-│   ├── inventory_dataset.cpp
-│   └── data/
-│       └── SuperMarket Analysis.csv
-│
-├── Module05-Classes-Objects/
-│   ├── README.md
-│   ├── main.cpp
-│   ├── InventoryTools.h
-│   └── InventoryTools.cpp
-│
-├── Module06-Records-Storage/
-│   ├── README.md
-│   ├── main.cpp
-│   ├── Product.h
-│   └── Product.cpp
-│
-├── Module07-Security-Search/
-│   ├── README.md
-│   ├── main.cpp
-│   ├── Product.h
-│   ├── Product.cpp
-│   ├── User.h
-│   ├── User.cpp
-│   ├── InventorySystem.h
-│   └── InventorySystem.cpp
-│
-├── Module08-Input-Validation/
-│   ├── README.md
-│   ├── main.cpp
-│   ├── Product.h
-│   ├── Product.cpp
-│   ├── User.h
-│   ├── User.cpp
-│   ├── InventorySystem.h
-│   ├── InventorySystem.cpp
-│   ├── InputValidator.h
-│   └── InputValidator.cpp
-│
-├── Midterm/
-│   ├── README.md
-│   ├── main.cpp
-│   ├── Product.h
-│   ├── Product.cpp
-│   ├── User.h
-│   ├── User.cpp
-│   ├── InventorySystem.h
-│   ├── InventorySystem.cpp
-│   ├── InputValidator.h
-│   ├── InputValidator.cpp
-│   ├── inventory.txt
-│   └── output.pdf
-│
-├── Module09-AI-Application/
-│   ├── README.md
-│   ├── main.cpp
-│   ├── Product.h
-│   ├── Product.cpp
-│   ├── InventorySystem.h
-│   ├── InventorySystem.cpp
-│   ├── AIInventoryAssistant.h
-│   └── AIInventoryAssistant.cpp
-│
-├── Module10-Future-of-AI/
-│   ├── README.md
-│   └── main.cpp
-│
-├── Module11-Application-Showcase/
-│   ├── README.md
-│   └── Inventory-Manager-Showcase.pptx
-│
-├── Module12-Cpp-and-AI/
-│   ├── README.md
-│   ├── main.cpp
-│   ├── Product.h
-│   ├── Product.cpp
-│   ├── PerformanceAnalyzer.h
-│   └── PerformanceAnalyzer.cpp
-│
-├── Module13-Careers-Mini-Project/
-│   ├── README.md
-│   ├── main.cpp
-│   ├── MaintenanceRecord.h
-│   ├── MaintenanceRecord.cpp
-│   ├── MaintenanceTracker.h
-│   ├── MaintenanceTracker.cpp
-│   ├── InputValidator.h
-│   ├── InputValidator.cpp
-│   └── data/
-│       └── maintenance.txt
-│
-├── Module14-AI-Agents/
-└── Module15-Resources/
-```
-
-> **Note:** Module directory names were created during the original
-> repository setup and are retained for organizational consistency.
-> Each module README documents the actual assignment title and concepts
-> covered.
-
----
-
-# 📚 Module Progress
-
-| Module | Actual Assignment Topic | Status |
-|:---:|---|:---:|
-| 01 | [Development Environment & GitHub](./Module01-Setup/) | ✅ Complete |
-| 02 | [Menus, Switch Case & Application Flow](./Module02-Variables/) | ✅ Complete |
-| 03 | [Variables, Cin & Cout](./Module03-Datasets-Arrays-Pointers/) | ✅ Complete |
-| 04 | [Datasets, Arrays & Pointers](./Module04-Functions-Headers/) | ✅ Complete |
-| 05 | [Records, Headers & Functions](./Module05-Classes-Objects/) | ✅ Complete |
-| 06 | [Creating Classes & Objects](./Module06-Records-Storage/) | ✅ Complete |
-| 07 | [Security, Roles & Binary Search](./Module07-Security-Search/) | ✅ Complete |
-| 08 | [Input Validation & Protecting Data](./Module08-Input-Validation/) | ✅ Complete |
-| 09 | [Using AI to Expand Your Application](./Module09-AI-Application/) | ✅ Complete |
-| 10 | [The Future of Application Development with AI](./Module10-Future-of-AI/) | ✅ Complete |
-| 11 | [Showcase Your Application](./Module11-Application-Showcase/) | ✅ Complete |
-| 12 | [C++ & AI](./Module12-Cpp-and-AI/) | ✅ Complete |
-| 13 | [C++ Careers & Build Your Mini Project](./Module13-Careers-Mini-Project/) | ✅ Complete |
-| 14 | AI Agents | ⏳ Upcoming |
-| 15 | Resources | ⏳ Upcoming |
-
----
-
-# ✅ Completed & Revised Modules
-
-## Module 01 — Development Environment Setup
-
-Module 1 established the development environment and GitHub workflow used
-throughout the course.
-
-### Completed
-
-- [x] Public GitHub repository created
-- [x] C++ development environment prepared
-- [x] Repository organized
-- [x] Original C++ test program created
-- [x] Program compiled successfully
-- [x] Program tested successfully
-- [x] GitHub workflow practiced
-
-➡️ **[View Module 01](./Module01-Setup/)**
-
----
-
-## Module 02 — Menus, Switch Case & Application Flow
-
-Module 2 established the Inventory Manager's menu and application flow.
-
-```text
-Menu
-  │
-  ▼
-User Choice
-  │
-  ▼
-Input Validation
-  │
-  ▼
-switch/case
-  │
-  ▼
-Function
-  │
-  ▼
-Return to Menu
-```
-
-### Completed
-
-- [x] Command-line menu created
-- [x] Multiple menu options included
-- [x] Loop implemented
-- [x] `switch/case` implemented
-- [x] Functions created
-- [x] Invalid input handled
-- [x] Program compiled successfully
-- [x] Program tested successfully
-
-➡️ **[View Module 02](./Module02-Variables/)**
-
----
-
-## Module 03 — Variables, Cin & Cout
-
-Module 3 introduced variables and fundamental C++ data types.
-
-The completed program uses:
-
-```text
-7 Variables
-5 Different Data Types
-```
-
-Including:
-
-```text
-string
-int
-double
-char
-bool
-```
-
-### Completed
-
-- [x] Personalized welcome screen created
-- [x] User input captured
-- [x] Application information stored
-- [x] Multiple C++ data types used
-- [x] Every variable displayed
-- [x] Program compiled successfully
-- [x] Program tested successfully
-
-➡️ **[View Module 03](./Module03-Datasets-Arrays-Pointers/)**
-
----
-
-# ✅ Module 04 — Datasets, Arrays & Pointers
-
-Module 4 introduced working with external real-world data.
-
-A public **Supermarket Sales Dataset** was downloaded from Kaggle.
-
-The original CSV is included at:
-
-```text
-Module04-Functions-Headers/data/SuperMarket Analysis.csv
-```
-
-The revised program opens the downloaded CSV directly.
-
----
-
-## Module 04 Data Flow
-
-```text
-Kaggle
-   │
-   ▼
-Download CSV
-   │
-   ▼
-C++ File Input
-   │
-   ▼
-Read Records
-   │
-   ▼
-Select Fields
-   │
-   ▼
-Arrays
-   │
-   ▼
-Pointer Access
-```
-
-Three fields are used:
-
-```text
-Product Line
+SKU
+Product Name
+Current Quantity
+Reorder Point
+Target Stock Level
 Unit Price
-Quantity
 ```
 
-Seven records are selected.
-
-### Revision Status
+Example:
 
 ```text
-Original Grade:  2 / 10
-Revision:        Completed
-CSV Included:    Yes
-CSV Parsing:     Implemented
-Arrays:          Implemented
-Pointers:        Implemented
-Status:          Complete
+SKU:             1001
+Product:         Brake Pads
+Current Qty:     2
+Reorder Point:   5
+Target Stock:    15
+Unit Price:      $39.99
 ```
-
-➡️ **[View Module 04](./Module04-Functions-Headers/)**
 
 ---
 
-## Module 05 — Records, Headers & Functions
+# 🧰 Tools the Agent Can Use
 
-Module 5 expanded the Inventory Manager into a multi-file application.
+## Inventory Lookup
 
-Inventory records are represented using:
+Finds a Product by SKU.
 
 ```cpp
-struct InventoryRecord
+Product* findBySku(int sku);
+```
+
+## Low-Stock Scanner
+
+Returns Products at or below their configured reorder point.
+
+```cpp
+std::vector<const Product*> getLowStockProducts() const;
+```
+
+## Restock Quantity Calculator
+
+```text
+Recommended Order = Target Stock - Current Quantity
+```
+
+Example:
+
+```text
+Target Stock:        15
+Current Quantity:     2
+Recommended Order:   13
+```
+
+## Estimated-Cost Calculator
+
+```text
+Estimated Cost = Recommended Order × Unit Price
+```
+
+For Brake Pads:
+
+```text
+13 × $39.99 = $519.87
+```
+
+## Human Approval Prompt
+
+Before a sensitive action occurs:
+
+```text
+Approve simulated restock for this Product? (y/n):
+```
+
+---
+
+# ✅ Actions the Agent Can Take Automatically
+
+The agent may perform these low-risk actions without approval:
+
+- Read inventory information
+- Search Products
+- Identify low-stock Products
+- Calculate reorder quantities
+- Estimate proposed purchase costs
+- Explain why a Product needs attention
+- Prepare a restock recommendation
+
+These actions do not spend money or permanently change external business data.
+
+---
+
+# 🛑 Actions Requiring Human Approval
+
+The agent must stop before:
+
+- Placing or simulating a purchase order
+- Changing inventory quantities
+- Spending company money
+- Overriding business rules
+- Performing a high-impact action
+
+The prototype demonstrates this approval boundary directly.
+
+```text
+Agent Proposal
+     │
+     ▼
+Sensitive Action?
+     │
+ ┌───┴───┐
+ │       │
+No      Yes
+ │       │
+ ▼       ▼
+Continue Ask Human
+          │
+     ┌────┴────┐
+     │         │
+  Approve     Deny
+     │         │
+     ▼         ▼
+ Simulate      Stop
+  Action      No Change
+```
+
+---
+
+# 👤 Why Human Approval Matters
+
+An agent could receive incomplete or incorrect information. Inventory decisions
+may also depend on supplier problems, budgets, seasonal demand, duplicate data,
+or changing business priorities.
+
+For that reason, the agent does not receive unlimited authority.
+
+A human remains responsible for decisions with financial or permanent
+consequences.
+
+---
+
+# 🔄 Seven-Step Agent Loop
+
+The prototype follows the starter-code flow from Module 14.
+
+## 1. Receive Goal
+
+```text
+Review inventory and prepare a safe restock recommendation.
+```
+
+## 2. Understand Request
+
+The agent interprets the goal as:
+
+```text
+Find low stock
+Calculate a reorder proposal
+Prepare a recommendation
+```
+
+## 3. Check Available Data
+
+The agent reads inventory records, target levels, reorder points, and prices.
+
+## 4. Choose a Tool / Action
+
+The agent chooses an appropriate tool such as the low-stock scanner or restock
+calculator.
+
+## 5. Execute a Safe Action
+
+Example:
+
+```text
+Product: Brake Pads
+Current Quantity: 2
+Proposed Order Quantity: 13
+Estimated Cost: $519.87
+```
+
+No inventory data changes during this step.
+
+## 6. Check Result
+
+The agent determines whether continuing would spend money or change inventory.
+
+## 7. Continue or Ask a Human
+
+The agent pauses and requests approval before the sensitive action.
+
+---
+
+# 🧠 AgentProposal Structure
+
+The analysis result is stored separately from the final action.
+
+```cpp
+struct AgentProposal
 {
-    std::string itemName;
-    int quantity;
-    double price;
+    int sku = 0;
+    std::string productName;
+    int currentQuantity = 0;
+    int recommendedOrderQuantity = 0;
+    double estimatedCost = 0.0;
+    std::string reason;
+    bool requiresHumanApproval = true;
 };
 ```
 
-The module introduced:
-
-```text
-main.cpp
-InventoryTools.h
-InventoryTools.cpp
-```
-
-Functions include:
-
-```cpp
-addRecord()
-displayRecords()
-calculateInventoryValue()
-```
-
-### Completed
-
-- [x] Inventory record created
-- [x] Add function created
-- [x] Display function created
-- [x] Calculation function created
-- [x] Custom header created
-- [x] Function declarations separated
-- [x] Function implementations separated
-- [x] Program compiled successfully
-- [x] Program tested successfully
-
-➡️ **[View Module 05](./Module05-Classes-Objects/)**
+This separation is important because a recommendation should not automatically
+become an action.
 
 ---
 
-# ✅ Module 06 — Creating Classes & Objects
+# 🤖 InventoryAgent Class
 
-Module 6 introduced object-oriented programming.
-
-The application now contains a `Product` class with:
+Agent behavior is isolated inside its own class.
 
 ```cpp
+class InventoryAgent
+{
 private:
-    std::string name;
-    int sku;
-    int quantity;
-    double price;
+    InventorySystem& inventory;
+
+    int chooseOrderQuantity(
+        const Product& product
+    ) const;
+
+    AgentProposal createProposal(
+        const Product& product
+    ) const;
+
+public:
+    explicit InventoryAgent(
+        InventorySystem& inventory
+    );
+
+    void showDesign() const;
+    void analyzeInventory() const;
+    void runGoal(const std::string& goal);
+};
 ```
 
-The class demonstrates:
-
-- Private data members
-- Constructor
-- Member functions
-- Getters
-- Setters
-- Encapsulation
-- The `this` pointer
-- Object life cycles
-
-Two Product objects are created:
-
-```cpp
-Product product1(
-    "Brake Pads",
-    1001,
-    5,
-    39.99
-);
-
-Product product2(
-    "Oil Filter",
-    1002,
-    10,
-    8.99
-);
-```
-
-The application also reinforces `main()` as the application coordinator:
-
-```cpp
-int main()
-{
-    showWelcome();
-    showMenu();
-    demonstrateProducts();
-
-    return 0;
-}
-```
-
-### Completed
-
-- [x] Product class created
-- [x] Private members created
-- [x] Constructor created
-- [x] Member functions created
-- [x] Getters created
-- [x] Setters created
-- [x] Encapsulation demonstrated
-- [x] `this` pointer demonstrated
-- [x] Two objects created
-- [x] Three functions called from `main()`
-- [x] Program compiled successfully
-- [x] Program tested successfully
-
-➡️ **[View Module 06](./Module06-Records-Storage/)**
+This keeps agent logic separate from inventory storage.
 
 ---
 
-# ✅ Module 07 — Security, Roles & Binary Search
+# 📦 Product Class
 
-Module 7 introduces application permissions and algorithm-based searching.
-
-The Inventory Manager now supports two user roles:
-
-```text
-Admin
-Regular User
-```
-
-The application uses inheritance, access modifiers, role-based
-authorization, sorted product records, and binary search.
-
----
-
-## 👤 User Hierarchy
-
-The application uses a common `User` base class:
-
-```text
-              User
-               │
-       ┌───────┴───────┐
-       │               │
-       ▼               ▼
-     Admin        RegularUser
-```
-
-The base class defines a common permission interface.
-
----
-
-# 👑 Admin Role
-
-The Admin role has permission to:
-
-```text
-View Records       ✅
-Search Records     ✅
-Add Records        ✅
-Delete Records     ✅
-```
-
-The Admin class inherits from `User`:
+The Product class stores the data needed by the agent.
 
 ```cpp
-class Admin : public User
-```
-
-Admin permissions are implemented using:
-
-```cpp
-bool Admin::canView() const
+class Product
 {
-    return true;
-}
-
-bool Admin::canAdd() const
-{
-    return true;
-}
-
-bool Admin::canDelete() const
-{
-    return true;
-}
-```
-
----
-
-# 👤 Regular User Role
-
-The Regular User has permission to:
-
-```text
-View Records       ✅
-Search Records     ✅
-Add Records        ❌
-Delete Records     ❌
-```
-
-The class inherits from `User`:
-
-```cpp
-class RegularUser : public User
-```
-
-Its permissions are:
-
-```cpp
-bool RegularUser::canView() const
-{
-    return true;
-}
-
-bool RegularUser::canAdd() const
-{
-    return false;
-}
-
-bool RegularUser::canDelete() const
-{
-    return false;
-}
-```
-
----
-
-# 🔐 Role-Based Authorization
-
-Before protected actions are performed, the application checks the
-current user's role permissions.
-
-For example:
-
-```cpp
-if (!currentUser.canAdd())
-{
-    std::cout
-        << "Access denied: Regular Users cannot add records.\n";
-
-    break;
-}
-```
-
-Delete permission is checked the same way.
-
-This demonstrates basic application authorization.
-
----
-
-# 🔒 Access Modifiers
-
-Module 7 demonstrates:
-
-### `private`
-
-Used for Product and InventorySystem data.
-
-```cpp
 private:
     int sku;
     std::string name;
     int quantity;
-    double price;
-```
-
-### `protected`
-
-Used by the `User` base class:
-
-```cpp
-protected:
-    std::string username;
-```
-
-### `public`
-
-Used for constructors, getters, role functions, and application
-operations.
-
----
-
-# 📦 Sorted Product Records
-
-Products are stored in ascending order according to SKU.
-
-Initial records:
-
-```text
-1001 — Brake Pads
-1002 — Oil Filter
-1005 — Air Filter
-1010 — Spark Plugs
-```
-
-If the Admin adds:
-
-```text
-1003 — Engine Cleaner
-```
-
-the Inventory Manager inserts it in the correct position:
-
-```text
-1001 — Brake Pads
-1002 — Oil Filter
-1003 — Engine Cleaner
-1005 — Air Filter
-1010 — Spark Plugs
-```
-
-This maintains the ordering required for binary search.
-
----
-
-# ➕ Sorted Insertion
-
-The Inventory Manager determines the correct insertion point:
-
-```cpp
-int insertIndex = 0;
-
-while (
-    insertIndex < productCount &&
-    products[insertIndex].getSku()
-        < product.getSku()
-)
-{
-    insertIndex++;
-}
-```
-
-Existing elements are shifted:
-
-```cpp
-for (
-    int i = productCount;
-    i > insertIndex;
-    i--
-)
-{
-    products[i] =
-        products[i - 1];
-}
-```
-
-The new record is inserted into its sorted position.
-
----
-
-# 🔍 Binary Search
-
-The application searches for products using:
-
-```cpp
-binarySearchBySku()
-```
-
-Implementation:
-
-```cpp
-int InventorySystem::binarySearchBySku(
-    int targetSku
-) const
-{
-    int left = 0;
-    int right = productCount - 1;
-
-    while (left <= right)
-    {
-        int mid =
-            left +
-            (right - left) / 2;
-
-        int middleSku =
-            products[mid].getSku();
-
-        if (middleSku == targetSku)
-        {
-            return mid;
-        }
-
-        if (middleSku < targetSku)
-        {
-            left = mid + 1;
-        }
-        else
-        {
-            right = mid - 1;
-        }
-    }
-
-    return -1;
-}
-```
-
-The SKU serves as the product's unique searchable identifier.
-
----
-
-# 🔎 Binary Search Example
-
-Searching for:
-
-```text
-1005
-```
-
-returns:
-
-```text
-Product found using binary search:
-
-SKU       Product                  Quantity    Price
-----------------------------------------------------------
-1005      Air Filter               7           $14.49
-```
-
-Searching for:
-
-```text
-9999
-```
-
-returns:
-
-```text
-No product found with SKU 9999.
+    int reorderPoint;
+    int targetStock;
+    double unitPrice;
+};
 ```
 
 ---
 
-# 🖥️ Module 07 Menu
+# 🗃️ InventorySystem
+
+The sample inventory contains:
 
 ```text
-========================================
-             INVENTORY MENU
-========================================
-1. View Records
-2. Search Record by SKU
-3. Add Record
-4. Delete Record
+1001 — Brake Pads       — Qty 2
+1002 — Oil Filter       — Qty 12
+1005 — Air Filter       — Qty 4
+1010 — Spark Plugs      — Qty 15
+1015 — Engine Cleaner   — Qty 3
+```
+
+This provides both healthy and low-stock conditions for the agent.
+
+---
+
+# 🧪 Example Agent Analysis
+
+The prototype identifies Brake Pads as low stock:
+
+```text
+SKU: 1001
+Product: Brake Pads
+Current Quantity: 2
+Recommended Order: 13
+Estimated Cost: $519.87
+Reason: Current quantity is at or below the configured reorder point.
+Human Approval Required: YES
+```
+
+It also identifies low stock for Air Filter and Engine Cleaner.
+
+---
+
+# 👨‍⚖️ Human Approval — Denied
+
+```text
+Approve simulated restock for this Product? (y/n): n
+
+Human did not approve the action.
+No inventory data changed.
+```
+
+The agent respects the human decision and stops.
+
+---
+
+# ✅ Human Approval — Approved
+
+```text
+Approve simulated restock for this Product? (y/n): y
+
+HUMAN APPROVAL RECEIVED.
+Simulation completed: inventory quantity was updated.
+No real purchase order was sent.
+```
+
+For Brake Pads:
+
+```text
+Before: 2
+Order:  13
+After:  15
+```
+
+---
+
+# ⚠️ Prototype Safety
+
+This classroom prototype does **not**:
+
+- Contact a real supplier
+- Place a real purchase order
+- Spend real money
+- Connect to a payment system
+- Call a live AI model
+- Modify an external database
+
+The approved action only simulates a restock by updating the Product quantity
+in program memory.
+
+---
+
+# 🖥️ Application Menu
+
+```text
+============================================================
+                    MODULE 14 MENU
+============================================================
+1. View Inventory
+2. View AI Agent Design
+3. Run Agent Inventory Analysis
+4. Run Agent Goal / Human Approval Demo
 5. Exit
 ```
 
-The options are displayed to both roles, but permissions determine which
-actions can actually be performed.
+### Option 1 — View Inventory
+
+Displays SKU, Product, quantity, reorder point, target stock, and price.
+
+### Option 2 — View AI Agent Design
+
+Displays the industry, goal, accessible information, tools, actions, and human
+approval requirements.
+
+### Option 3 — Run Agent Inventory Analysis
+
+Scans every Product and displays low-stock recommendations without changing
+inventory data.
+
+### Option 4 — Run Agent Goal / Human Approval Demo
+
+Runs the complete agent loop and demonstrates human oversight.
+
+### Option 5 — Exit
+
+Closes the program normally.
 
 ---
 
-# 🧩 Module 07 Architecture
+# 🏗️ Application Architecture
 
 ```text
-                     INVENTORY MANAGER
-                            │
-             ┌──────────────┼──────────────┐
-             │              │              │
-             ▼              ▼              ▼
-          Product          User       InventorySystem
-             │              │              │
-             │       ┌──────┴──────┐       │
-             │       │             │       │
-             ▼       ▼             ▼       ▼
-          Records  Admin     RegularUser  Sorted Array
-                                            │
-                                            ▼
-                                       Binary Search
+                       INVENTORY MANAGER
+                              │
+                 ┌────────────┴────────────┐
+                 │                         │
+                 ▼                         ▼
+          InventorySystem             User Interface
+                 │
+                 ▼
+              Product
+                 │
+                 ▼
+           InventoryAgent
+                 │
+       ┌─────────┼─────────┐
+       │         │         │
+       ▼         ▼         ▼
+   Scan Data   Calculate  Estimate
+   Low Stock   Restock     Cost
+       │         │         │
+       └─────────┴─────────┘
+                 │
+                 ▼
+           AgentProposal
+                 │
+                 ▼
+          Sensitive Action?
+                 │
+           ┌─────┴─────┐
+           │           │
+          No          Yes
+           │           │
+           ▼           ▼
+       Continue    Human Approval
+                       │
+                 ┌─────┴─────┐
+                 │           │
+                 ▼           ▼
+              Approve       Deny
+                 │           │
+                 ▼           ▼
+             Simulate       Stop
 ```
 
 ---
 
-# 🔀 Module 07 Application Flow
+# 🔗 Connection to Previous Modules
 
 ```text
-                   Program Starts
-                         │
-                         ▼
-                       main()
-                         │
-                         ▼
-                  Create Inventory
-                         │
-                         ▼
-                   Seed Products
-                         │
-                         ▼
-                  Create User Roles
-                         │
-              ┌──────────┴──────────┐
-              │                     │
-              ▼                     ▼
-            Admin              RegularUser
-              │                     │
-              └──────────┬──────────┘
-                         │
-                         ▼
-                    Choose Role
-                         │
-                         ▼
-                  Application Menu
-                         │
-        ┌────────────────┼────────────────┐
-        │                │                │
-        ▼                ▼                ▼
-       View            Search           Modify
-        │                │                │
-        ▼                ▼                ▼
-Permission Check   Binary Search   Permission Check
-                                          │
-                                   ┌──────┴──────┐
-                                   │             │
-                                   ▼             ▼
-                                  Add          Delete
-```
-
----
-
-# 🧪 Module 07 Testing
-
-The Admin role was tested to verify:
-
-- Records can be viewed
-- Existing SKUs can be searched
-- Missing SKUs return not found
-- New products can be added
-- New products remain sorted by SKU
-- Newly added products can be found using binary search
-- Products can be deleted
-- Deleted products are removed
-- Application exits normally
-
-The Regular User role was tested to verify:
-
-- Records can be viewed
-- Records can be searched
-- Add attempts are denied
-- Delete attempts are denied
-- Application exits normally
-
----
-
-# ✅ Module 07 Requirements
-
-| Assignment Requirement | Implementation |
-|---|---|
-| Admin role | `Admin` |
-| Regular User role | `RegularUser` |
-| Admin can add | ✅ |
-| Admin can view | ✅ |
-| Admin can delete | ✅ |
-| Regular User can view | ✅ |
-| Regular User cannot add | ✅ |
-| Regular User cannot delete | ✅ |
-| Sorted records | SKU ascending |
-| Binary search | `binarySearchBySku()` |
-| Unique search field | SKU |
-| Inheritance | `Admin` / `RegularUser` → `User` |
-| Access modifiers | `private`, `protected`, `public` |
-
-### Completed
-
-- [x] User base class created
-- [x] Admin role created
-- [x] Regular User role created
-- [x] Admin can view records
-- [x] Admin can search records
-- [x] Admin can add records
-- [x] Admin can delete records
-- [x] Regular User can view records
-- [x] Regular User can search records
-- [x] Regular User cannot add records
-- [x] Regular User cannot delete records
-- [x] Permission checks implemented
-- [x] Inheritance demonstrated
-- [x] Access modifiers demonstrated
-- [x] SKU used as unique field
-- [x] Records maintained in sorted order
-- [x] Sorted insertion implemented
-- [x] Binary search implemented
-- [x] Missing records handled
-- [x] Program compiled successfully
-- [x] Admin role fully tested
-- [x] Regular User role fully tested
-- [x] Module 7 uploaded to GitHub
-- [x] Module 7 completed
-
-➡️ **[View Module 07](./Module07-Security-Search/)**
-
----
-
-# ✅ Module 08 — Input Validation & Protecting Data
-
-Module 8 adds a reusable validation layer to the Inventory Manager.
-
-The application no longer assumes that user input is valid. Values are checked
-before they are accepted or stored.
-
-Validation now covers:
-
-```text
-Type
-Range
-Required Fields
-Unique IDs
-Date Format
-Calendar Dates
-Leap Years
-```
-
-The module introduces the `InputValidator` class:
-
-```cpp
-class InputValidator
-{
-public:
-    static int getIntInRange(...);
-    static double getDoubleInRange(...);
-    static std::string getRequiredString(...);
-    static std::string getDateMMDDYYYY(...);
-    static bool isValidDate(...);
-};
-```
-
-Product records also include a validated date:
-
-```cpp
-std::string dateAdded;
-```
-
-### Validation Examples
-
-The application rejects:
-
-```text
-Negative SKU values
-Negative quantities
-Invalid prices
-Empty Product names
-Whitespace-only names
-Duplicate SKUs
-Incorrect date formats
-Impossible calendar dates
-Invalid leap-year dates
-Nonnumeric menu input
-Out-of-range menu choices
-```
-
-Each invalid entry produces a useful error message and allows the user to try
-again.
-
-### Existing Features Preserved
-
-Module 8 keeps the functionality from Module 7:
-
-- [x] Admin permissions
-- [x] Regular User restrictions
-- [x] Sorted Product records
-- [x] Sorted insertion
-- [x] Binary search
-- [x] Record deletion
-- [x] Multi-file application design
-
-### Completed
-
-- [x] InputValidator class created
-- [x] Integer validation implemented
-- [x] Decimal validation implemented
-- [x] Range validation implemented
-- [x] Required-field validation implemented
-- [x] Empty names rejected
-- [x] Negative values rejected where invalid
-- [x] Duplicate SKU protection implemented
-- [x] Date-format validation implemented
-- [x] Calendar-date validation implemented
-- [x] Leap-year validation implemented
-- [x] Retry loops implemented
-- [x] Helpful error messages implemented
-- [x] Program compiled successfully
-- [x] Admin workflow tested successfully
-- [x] Regular User workflow tested successfully
-- [x] Module 8 uploaded to GitHub
-- [x] Module 8 completed
-
-➡️ **[View Module 08](./Module08-Input-Validation/)**
-
----
-
-# 🎓 Midway Project — Inventory Management System
-
-The Midway Project is a separate project milestone that combines the C++
-concepts introduced throughout the first half of the course into one complete
-Inventory Management System.
-
-It is stored in:
-
-```text
-Midterm/
-```
-
-The Midway version builds on the Inventory Manager developed in Modules 1–8
-while adding persistent file storage and dynamic memory.
-
-## Required Concepts Demonstrated
-
-| Required Concept | Midway Implementation |
-|---|---|
-| Data types and data sizes | Multiple C++ types + `sizeof()` demonstration |
-| File type | `inventory.txt` |
-| Pointers | Pointer access to dynamically allocated Product storage |
-| Arrays | Product collection |
-| Search algorithm | Binary search by SKU |
-| Strings | Product names, dates, usernames |
-| File I/O | `ifstream` / `ofstream` |
-| At least two classes | `Product`, `InventorySystem`, `User`, `InputValidator` |
-| Dynamic memory | `new[]` / `delete[]` |
-
-## Midway Features
-
-The completed project includes:
-
-- Admin and Regular User roles
-- Role-based authorization
-- Add Product
-- View Products
-- Search Products
-- Delete Products
-- Sorted insertion by SKU
-- Binary search
-- Duplicate SKU protection
-- Input validation
-- Date validation
-- Dynamic Product storage
-- Pointer demonstration
-- Data-size demonstration
-- Text-file loading
-- Text-file saving
-- Persistent inventory data
-
-## Persistent Storage
-
-The Midway Project uses:
-
-```text
-inventory.txt
-```
-
-Inventory records are loaded from the file and saved back to disk so the
-application can preserve data between program runs.
-
-## Dynamic Memory
-
-The Product collection is dynamically allocated and accessed through a
-pointer.
-
-This demonstrates:
-
-```text
-Product*
-new[]
-delete[]
-Pointer Access
-Dynamic Array Storage
-```
-
-## Midway Report
-
-The Midway folder also contains:
-
-```text
-output.pdf
-```
-
-The report documents:
-
-- What the program does
-- How the program works
-- Required C++ concepts
-- Program architecture
-- Compilation/testing results
-- Screenshots of the running application
-
-### Completed
-
-- [x] Midway Inventory Management System built
-- [x] Required C++ concepts implemented
-- [x] Dynamic memory implemented
-- [x] Pointer demonstration implemented
-- [x] Binary search implemented
-- [x] File I/O implemented
-- [x] Persistent text-file storage implemented
-- [x] Multiple classes implemented
-- [x] Input validation integrated
-- [x] Role permissions integrated
-- [x] Project compiled successfully
-- [x] Admin workflow tested
-- [x] Regular User workflow tested
-- [x] File save/load tested
-- [x] `output.pdf` created
-- [x] Midway Project completed
-
-➡️ **[View Midway Project](./Midterm/)**
-
----
-
-# ✅ Module 09 — Using AI to Expand Your Application
-
-Module 9 explores how AI can become an application feature rather than only a
-tool used during development.
-
-The Inventory Manager adds an **AI Restock Recommendation Assistant** as a
-working mock prototype.
-
-The feature analyzes Product information and returns:
-
-```text
-Classification
-Recommendation
-Explanation
-```
-
-The prototype uses four recommendation categories:
-
-```text
-CRITICAL
-RESTOCK SOON
-MONITOR
-HEALTHY
-```
-
-The AI-oriented application flow is:
-
-```text
-Inventory Data
-      │
-      ▼
-AIInventoryAssistant
-      │
-      ▼
-AIRecommendation
-      │
-      ▼
-Validate Result
-      │
-      ▼
-Display Recommendation
-```
-
-### Completed
-
-- [x] AI-powered feature selected
-- [x] Required Product data documented
-- [x] User-visible output documented
-- [x] Mock AI prototype created
-- [x] `AIInventoryAssistant` class created
-- [x] `AIRecommendation` result structure created
-- [x] Recommendation categories implemented
-- [x] AI result validation implemented
-- [x] Future live-AI architecture documented
-- [x] Invalid menu input tested
-- [x] Program compiled successfully
-- [x] Program tested successfully
-- [x] Module 9 uploaded to GitHub
-- [x] Module 9 completed
-
-➡️ **[View Module 09](./Module09-AI-Application/)**
-
----
-
-# ✅ Module 10 — The Future of Application Development with AI
-
-Module 10 explores how AI may change software development while keeping human
-developers responsible for architecture, security, verification, and important
-technical decisions.
-
-The assignment imagines the Inventory Manager **five years from now** and
-identifies three tasks AI could help automate:
-
-```text
-1. Demand forecasting and restock recommendations
-2. Natural-language inventory search and summaries
-3. Automated testing, anomaly detection, and maintenance assistance
-```
-
-Two responsibilities remain with human developers:
-
-```text
-1. Security, privacy, permissions, and approval of sensitive changes
-2. System architecture, business rules, and final verification
-```
-
-The module also includes the course's eight-step future workflow:
-
-```text
-Define → Design → Ask AI → Implement → Test
-       → Review Security → Improve → Deploy & Monitor
-```
-
-### Completed
-
-- [x] Five-year application vision created
-- [x] Three AI-assisted tasks identified
-- [x] Two human-owned responsibilities identified
-- [x] Reasoning documented for all responsibilities
-- [x] Future development workflow documented
-- [x] Module connected to the Inventory Manager
-- [x] C++ prototype created
-- [x] Program compiled successfully
-- [x] Program fully tested
-- [x] Module 10 uploaded to GitHub
-- [x] Module 10 completed
-
-➡️ **[View Module 10](./Module10-Future-of-AI/)**
-
----
-
-# ✅ Module 11 — Showcase Your Application
-
-Module 11 focuses on communicating the completed application clearly to a
-non-technical or mixed audience.
-
-A **9-slide Inventory Manager presentation** was created with:
-
-- The problem and target user
-- Key application features
-- Application data flow
-- Real program screenshots
-- A short How-to-Use guide
-- C++ concepts used
-- Challenges and lessons learned
-- Future improvements
-
-The presentation is stored at:
-
-```text
-Module11-Application-Showcase/Inventory-Manager-Showcase.pptx
-```
-
-### Completed
-
-- [x] 9-slide presentation created
-- [x] Problem and target user explained
-- [x] Key features documented
-- [x] Data-flow diagram included
-- [x] Application screenshots included
-- [x] How-to-use guide included
-- [x] C++ concepts documented
-- [x] Challenges and lessons learned included
-- [x] Future improvements included
-- [x] Presentation visually reviewed
-- [x] Module 11 uploaded to GitHub
-- [x] Module 11 completed
-
-➡️ **[View Module 11](./Module11-Application-Showcase/)**
-
----
-
-# ✅ Module 12 — C++ & AI
-
-Module 12 examines how C++ contributes to modern AI systems and adds a
-performance-focused feature to the Inventory Manager.
-
-For the research portion, the module studies **llama.cpp**, an AI inference
-project implemented in C/C++. The research focuses on how C++ contributes to:
-
-- High-performance inference
-- Low-level memory control
-- Hardware-specific optimization
-- CPU and GPU backends
-- Quantization and reduced memory use
-
-For the application portion, Module 12 adds a **high-speed bulk restock-risk
-scoring system** and a benchmark that processes **250,000 Product records**.
-
-### Performance Features
-
-```text
-Fast Restock-Risk Scoring
-250,000-Record Benchmark
-std::chrono Timing
-Throughput Calculation
-std::vector<Product>
-vector::reserve()
-const Product& References
-```
-
-The performance-focused architecture is:
-
-```text
-Inventory Products
-       │
-       ▼
-PerformanceAnalyzer
-       │
-       ▼
-Fast Risk Scoring
-       │
-       ▼
-Large-Scale Benchmark
-       │
-       ▼
-Elapsed Time / Throughput
-```
-
-### Completed
-
-- [x] Real AI system researched
-- [x] C++ contribution to AI explained
-- [x] Performance role documented
-- [x] Memory-control role documented
-- [x] Hardware optimization documented
-- [x] Quantization discussed
-- [x] Performance-focused feature implemented
-- [x] Bulk risk scoring implemented
-- [x] 250,000-record benchmark implemented
-- [x] `std::chrono` timing implemented
-- [x] Throughput calculated
-- [x] `std::vector::reserve()` used
-- [x] Constant references used to avoid unnecessary copying
-- [x] Invalid input tested
-- [x] Program compiled successfully
-- [x] Final student-environment test passed
-- [x] Module 12 uploaded to GitHub
-- [x] Module 12 completed
-
-➡️ **[View Module 12](./Module12-Cpp-and-AI/)**
-
----
-
-# ✅ Module 13 — C++ Careers & Build Your Mini Project
-
-Module 13 applies course concepts to a separate portfolio application:
-
-> **Vehicle Maintenance Tracker**
-
-The mini project combines C++ fundamentals, object-oriented design, input
-validation, searching, and persistent file storage into one functioning
-application.
-
-Key features include:
-
-- Menu-driven application flow
-- Multi-file classes and functions
-- `std::vector` data storage
-- Persistent `maintenance.txt` file storage
-- Validated numeric and text input
-- Binary search by maintenance ID
-- Case-insensitive keyword search
-- Sorted record insertion
-- Mileage updates
-- Automatic `OK`, `DUE SOON`, and `OVERDUE` maintenance status
-
-The project demonstrates concepts from Modules 2, 3, 5, 6, 7, 8, the Midway
-Project, and Module 13.
-
-### Completed
-
-- [x] Vehicle Maintenance Tracker created
-- [x] Menu and functions implemented
-- [x] Data storage implemented
-- [x] Input validation implemented
-- [x] Binary search implemented
-- [x] Keyword search implemented
-- [x] Classes and encapsulation implemented
-- [x] Persistent file I/O implemented
-- [x] Original maintenance-status feature implemented
-- [x] Program compiled successfully
-- [x] Program fully tested
-- [x] Saved records reload correctly
-- [x] Module 13 uploaded to GitHub
-- [x] Module 13 completed
-
-➡️ **[View Module 13](./Module13-Careers-Mini-Project/)**
-
----
-
-# 🧩 Current Application Architecture
-
-After Modules 1–9 and Module 12, the Inventory Manager combines application flow,
-validation, permissions, persistence, AI-oriented features, and performance
-analysis. Module 11 documents that system through a professional showcase, while
-Module 13 adds a separate Vehicle Maintenance Tracker portfolio application.
-
-```text
-                              INVENTORY MANAGER
-                                     │
-        ┌────────────────────────────┼────────────────────────────┐
-        │                            │                            │
-        ▼                            ▼                            ▼
-   Core Inventory               AI Features                Performance
-        │                            │                            │
-        ▼                            ▼                            ▼
- InventorySystem          AIInventoryAssistant        PerformanceAnalyzer
-        │                            │                            │
-        ├── Sorted Records           ├── Classification          ├── Bulk Scoring
-        ├── Binary Search            ├── Recommendation          ├── Benchmarking
-        ├── Validation               ├── Explanation             ├── std::chrono
-        ├── Role Permissions         └── Result Validation       └── Throughput
-        └── File I/O
-             │
-             ▼
-        inventory.txt
-```
-
-The Midway Project adds dynamic memory and persistent file storage. Module 9
-adds an AI-oriented recommendation layer, Module 11 communicates the application
-through a presentation, Module 12 demonstrates where C++ performance becomes
-valuable at larger scale, and Module 13 applies the same course skills to a
-second working application.
-
----
-
-# 📈 Application Evolution
-
-```text
-Module 01
-Development Environment
-        │
-        ▼
 Module 02
-Menus & Application Flow
+Menus & Control Flow
         │
         ▼
 Module 03
-Variables & Data Types
-        │
-        ▼
-Module 04
-External Dataset
-CSV → Arrays → Pointers
+Variables & Strings
         │
         ▼
 Module 05
-Records → Headers → Functions
+Functions & Headers
         │
         ▼
 Module 06
-Classes → Objects → Encapsulation
+Classes & Objects
         │
         ▼
 Module 07
-Roles → Permissions → Binary Search
+Permissions & Searching
         │
         ▼
 Module 08
-Input Validation → Protected Data
-        │
-        ▼
-Midway Project
-Dynamic Memory → File I/O → Persistence
+Input Validation
         │
         ▼
 Module 09
-AI Restock Recommendation Prototype
+AI Recommendation Feature
         │
         ▼
 Module 10
-Future of My Application Plan
-AI Assistance + Human Responsibility
-        │
-        ▼
-Module 11
-Application Showcase
-9-Slide Presentation
+Future AI Development Plan
         │
         ▼
 Module 12
-C++ & AI Performance Layer
-250K-Record Benchmark
+C++ Performance in AI
         │
         ▼
-Module 13
-Vehicle Maintenance Tracker
-Mini Project + File Persistence
+Module 14
+AI Agent + Human Oversight
+```
+
+Module 9 demonstrated:
+
+```text
+Data → AI-style Analysis → Recommendation
+```
+
+Module 14 expands this into:
+
+```text
+Goal → Data → Tool → Proposal → Risk Check → Human / Action
 ```
 
 ---
 
-# 🔗 Data & Design Progression
+# 🧩 C++ Concepts Demonstrated
 
-```text
-Variable
-   │
-   ▼
-Array
-   │
-   ▼
-Record
-   │
-   ▼
-Functions
-   │
-   ▼
-Class
-   │
-   ▼
-Object
-   │
-   ▼
-Collection of Objects
-   │
-   ▼
-Sorted Records
-   │
-   ▼
-Binary Search
-   │
-   ▼
-Role-Based Access
-   │
-   ▼
-Input Validation
-   │
-   ▼
-Dynamic Memory
-   │
-   ▼
-File I/O
-   │
-   ▼
-Persistent Storage
-   │
-   ▼
-AI Recommendation Layer
-   │
-   ▼
-Performance Analysis
-   │
-   ▼
-Large-Scale Inventory Processing
-```
+- `main()`
+- Strings
+- Functions
+- Classes
+- Objects
+- Encapsulation
+- Structures
+- References
+- Pointers
+- `std::vector`
+- Loops
+- `switch/case`
+- Conditional logic
+- Input validation
+- Multi-file application design
+- Human-in-the-loop workflow
+- Application architecture
 
 ---
 
-# 🔄 Development Workflow
+# 📁 Module Files
 
 ```text
-Plan
-  │
-  ▼
-Write Code
-  │
-  ▼
-Compile
-  │
-  ▼
-Test
-  │
-  ▼
-Review
-  │
-  ▼
-Debug
-  │
-  ▼
-Improve / Revise
-  │
-  ▼
-Commit
-  │
-  ▼
-Push
-  │
-  ▼
-Verify on GitHub
-  │
-  ▼
-Document
-```
-
-Typical Git workflow:
-
-```bash
-git add .
-git commit -m "Complete Module 13 Vehicle Maintenance Tracker"
-git push
+Module14-AI-Agents/
+│
+├── README.md
+├── main.cpp
+├── Product.h
+├── Product.cpp
+├── InventorySystem.h
+├── InventorySystem.cpp
+├── InventoryAgent.h
+└── InventoryAgent.cpp
 ```
 
 ---
 
 # 🧪 Testing
 
-Each module is tested before being considered complete.
+The exact Module 14 source was compiled with warnings enabled and tested.
 
-The project has now been tested for:
+## Build Tests
+
+- [x] `main.cpp` compiles
+- [x] `Product.cpp` compiles
+- [x] `InventorySystem.cpp` compiles
+- [x] `InventoryAgent.cpp` compiles
+- [x] Multi-file program links successfully
+
+## Menu Tests
+
+- [x] Inventory displays successfully
+- [x] Agent design displays successfully
+- [x] Inventory analysis runs successfully
+- [x] Agent goal demo runs successfully
+- [x] Exit closes normally
+- [x] Nonnumeric menu input is rejected
+- [x] User can retry invalid input
+
+## Agent Tests
+
+- [x] Agent receives a goal
+- [x] Agent interprets the request
+- [x] Agent checks available data
+- [x] Agent chooses a tool/action
+- [x] Agent prepares a restock proposal
+- [x] Agent calculates estimated cost
+- [x] Agent checks the result
+- [x] Agent identifies a sensitive action
+- [x] Agent asks a human for approval
+- [x] Denied action leaves inventory unchanged
+- [x] Approved action updates simulated inventory
+- [x] No real purchase order is created
+
+---
+
+# ✅ Module 14 Checklist
+
+- [x] Industry selected
+- [x] Business / Inventory Operations documented
+- [x] AI agent designed
+- [x] Agent goal documented
+- [x] Accessible information documented
+- [x] Agent tools documented
+- [x] Safe agent actions documented
+- [x] Human-approval actions documented
+- [x] Human oversight explained
+- [x] Seven-step agent loop implemented
+- [x] `AgentProposal` structure created
+- [x] `InventoryAgent` class created
+- [x] Inventory data connected to agent
+- [x] Low-stock scanner implemented
+- [x] Restock calculator implemented
+- [x] Cost estimation implemented
+- [x] Human approval prompt implemented
+- [x] Denied-action path tested
+- [x] Approved-action path tested
+- [x] Invalid menu input tested
+- [x] Program compiled successfully
+- [x] Final test completed in student development environment
+- [x] Module 14 files uploaded to GitHub
+- [x] Module 14 completed in repository
+
+---
+
+# 🎉 Module 14 Status
 
 ```text
-Compilation
-User Input
-Invalid Input
-Application Flow
-CSV Loading
-Array Processing
-Pointer Access
-Record Creation
-Calculations
-Multi-File Compilation
-Class Construction
-Object Creation
-Getters
-Setters
-Encapsulation
-Inheritance
-Permissions
-Sorted Insertion
-Binary Search
-Record Deletion
-Input Type Validation
-Range Validation
-Required Fields
-Date Validation
-Duplicate SKU Protection
-Dynamic Memory
-Pointer Access
-File Loading
-File Saving
-Persistent Storage
-Data Size Demonstration
-AI Recommendation Prototype
-AI Result Validation
-Performance Risk Scoring
-250,000-Record Benchmark
-std::chrono Timing
-Throughput Calculation
-Presentation Visual QA
-Application Showcase Review
-Vehicle Maintenance File Loading
-Vehicle Maintenance File Saving
-Vehicle Maintenance Binary Search
-Vehicle Maintenance Keyword Search
-Vehicle Maintenance Status Calculation
-Runtime Behavior
+Module:                  14
+Topic:                   C++ & AI Agents
+Industry:                Business / Inventory Operations
+Agent:                   Inventory Operations AI Agent
+
+Agent Goal:              Complete
+Information Access:      Documented
+Tools:                   Documented
+Safe Actions:            Implemented
+Human Approval:          Implemented
+Seven-Step Agent Loop:   Implemented
+
+Denied Path:             Passed
+Approved Path:           Passed
+Invalid Input Testing:   Passed
+Build:                   Successful
+Final Student Test:      Passed
+GitHub Upload:           Complete
+Status:                  ✅ Complete
 ```
 
 ---
 
 # ▶️ Building & Running
 
-## Module 02
-
-```bash
-g++ inventory_manager.cpp -o inventory_manager
-```
-
-## Module 03
-
-```bash
-g++ inventory_welcome.cpp -o inventory_welcome
-```
-
-## Module 04
-
-```bash
-g++ inventory_dataset.cpp -o inventory_dataset
-```
-
-Required dataset:
-
-```text
-data/SuperMarket Analysis.csv
-```
-
-## Module 05
-
-```bash
-g++ main.cpp InventoryTools.cpp -o inventory_manager
-```
-
-## Module 06
-
-```bash
-g++ main.cpp Product.cpp -o inventory_manager
-```
-
-## Module 07
-
-Compile all implementation files together:
-
-```bash
-g++ main.cpp Product.cpp User.cpp InventorySystem.cpp -o inventory_manager
-```
-
-## Module 08
-
-```bash
-g++ -std=c++17 main.cpp Product.cpp User.cpp InventorySystem.cpp InputValidator.cpp -o inventory_manager
-```
-
-## Module 09
+Compile all implementation files:
 
 ```bash
 g++ -std=c++17 -Wall -Wextra -pedantic \
-main.cpp Product.cpp InventorySystem.cpp AIInventoryAssistant.cpp \
--o inventory_manager
-```
-
-## Module 10
-
-```bash
-g++ -std=c++17 -Wall -Wextra -pedantic main.cpp -o future_application_plan
+main.cpp Product.cpp InventorySystem.cpp InventoryAgent.cpp \
+-o inventory_agent
 ```
 
 ### macOS / Linux
 
 ```bash
-./future_application_plan
+./inventory_agent
 ```
 
 ### Windows
 
 ```bash
-future_application_plan.exe
-```
-
-## Module 11
-
-Presentation file:
-
-```text
-Inventory-Manager-Showcase.pptx
-```
-
-The presentation contains 9 slides and can be opened in PowerPoint,
-Google Slides, or imported into Canva.
-
-## Module 12
-
-```bash
-g++ -std=c++17 -Wall -Wextra -pedantic \
-main.cpp Product.cpp PerformanceAnalyzer.cpp \
--o inventory_manager
-```
-
-## Module 13
-
-```bash
-g++ -std=c++17 -Wall -Wextra -pedantic \
-main.cpp MaintenanceRecord.cpp MaintenanceTracker.cpp InputValidator.cpp \
--o vehicle_maintenance_tracker
-```
-
-The program reads and writes:
-
-```text
-data/maintenance.txt
-```
-
-## Midway Project
-
-From inside the `Midterm/` folder:
-
-```bash
-g++ -std=c++17 -Wall -Wextra -pedantic *.cpp -o inventory_manager
-```
-
-The Midway version reads and writes:
-
-```text
-inventory.txt
-```
-
-and includes:
-
-```text
-output.pdf
-```
-
-as the project report.
-
-### Windows
-
-```bash
-inventory_manager.exe
-```
-
-### macOS / Linux
-
-```bash
-./inventory_manager
+inventory_agent.exe
 ```
 
 ---
 
-# 🔐 Repository Safety
+# 🧪 Recommended Final Test
 
-This repository is public.
-
-Sensitive or private information should never be committed.
-
-Do not commit:
+Run:
 
 ```text
-Passwords
-API Keys
-Access Tokens
-Private Credentials
-Database Passwords
-Authentication Secrets
-Confidential Information
+1
+2
+3
+4
+n
+4
+y
+1
+abc
+5
 ```
 
-The Module 7 role system demonstrates authorization logic but is not
-intended to be a production authentication system.
+This verifies inventory display, agent design, agent analysis, denied approval,
+approved approval, the updated quantity, invalid-input handling, and normal exit.
 
 ---
 
-# 📈 Project Goal
+# 🚀 Future Improvements
 
-The application currently demonstrates the following progression:
+A future Inventory Operations Agent could connect to:
 
-```text
-Development Environment
-        │
-        ▼
-Application Flow
-        │
-        ▼
-Variables
-        │
-        ▼
-External Dataset
-        │
-        ▼
-CSV Input
-        │
-        ▼
-Arrays & Pointers
-        │
-        ▼
-Records
-        │
-        ▼
-Headers & Functions
-        │
-        ▼
-Classes & Objects
-        │
-        ▼
-Encapsulation
-        │
-        ▼
-Inheritance
-        │
-        ▼
-Roles & Permissions
-        │
-        ▼
-Sorted Records
-        │
-        ▼
-Binary Search
-        │
-        ▼
-Input Validation
-        │
-        ▼
-Dynamic Memory
-        │
-        ▼
-File I/O
-        │
-        ▼
-Persistent Inventory Storage
-        │
-        ▼
-AI Recommendation Prototype
-        │
-        ▼
-Validated AI Results
-        │
-        ▼
-Application Showcase
-        │
-        ▼
-C++ Performance Analysis
-        │
-        ▼
-Large-Scale Benchmarking
-        │
-        ▼
-Vehicle Maintenance Mini Project
-        │
-        ▼
-Persistent Maintenance Storage
-```
+- A persistent inventory database
+- Supplier APIs
+- Purchase-order systems
+- Historical sales data
+- A live AI model
+- Demand forecasting
+- Product lead-time data
+- Budget limits
+- Notifications
+- Audit logs
+- Multi-user approval workflows
 
-The Midway Project demonstrates how the concepts introduced throughout the
-first eight modules can work together inside one larger application. Module 9
-adds AI-oriented application architecture, Module 10 documents a five-year
-AI-assisted development plan, Module 11 showcases the application, Module 12
-demonstrates performance-critical C++, and Module 13 proves those skills can be
-transferred into a second functioning application.
-
----
-
-# 📝 Current Status
+A future production architecture could look like:
 
 ```text
-Project:       Inventory Manager
-Language:      C++
-Developer:     John Saldivar
-
-Module 01:     Complete
-Module 02:     Complete
-Module 03:     Complete
-Module 04:     Complete
-Module 05:     Complete
-Module 06:     Complete
-Module 07:     Complete
-Module 08:     Complete
-Module 09:     Complete
-Module 10:     Complete
-Module 11:     Complete
-Module 12:     Complete
-Module 13:     Complete
-
-Modules Done:  13 / 15
-Latest Module: Module 13
-
-Module 09:
-AI Feature:           Restock Recommendation Assistant
-Prototype:            Mock AI
-Result Validation:    Implemented
-Architecture:         Documented
-Status:               Complete
-
-Module 10:
-Future Plan:          Complete
-Five-Year Vision:     Documented
-AI Tasks:             3 Identified
-Human Tasks:          2 Identified
-Workflow:             8 Steps Included
-C++ Prototype:        Tested
-Final Testing:        Passed
-Status:               Complete
-
-Midway Project:
-Inventory System:     Complete
-Dynamic Memory:       Implemented
-Pointers:             Implemented
-Arrays:               Implemented
-Binary Search:        Implemented
-File I/O:             Implemented
-Persistent Storage:   Implemented
-Classes:              Implemented
-Input Validation:     Implemented
-output.pdf:            Complete
-Status:               Complete
-
-Module 11:
-Presentation:         9 Slides
-Screenshots:          Included
-Data Flow:            Included
-How-To Guide:         Included
-Visual QA:            Passed
-Status:               Complete
-
-Module 12:
-Research System:      llama.cpp
-Performance Feature:  Bulk Restock-Risk Scoring
-Benchmark:            250,000 Product Records
-std::chrono:          Implemented
-Throughput:           Calculated
-Final Testing:        Passed
-Status:               Complete
-
-Module 13:
-Mini Project:         Vehicle Maintenance Tracker
-Data Storage:         Vector + Text File
-Binary Search:        Implemented
-Keyword Search:       Implemented
-Input Validation:     Implemented
-Persistent Storage:   Passed
-Final Testing:        Passed
-Status:               Complete
-
-Repository:    Public
-Development:   Active
+Business Goal
+      │
+      ▼
+AI Model / Agent
+      │
+      ▼
+Inventory Database
+      │
+      ├── Product Data
+      ├── Sales History
+      └── Supplier Data
+      │
+      ▼
+Agent Chooses Tool
+      │
+      ▼
+Prepare Action
+      │
+      ▼
+Policy / Risk Check
+      │
+      ├── Safe → Execute
+      │
+      └── Sensitive → Human Approval
 ```
 
 ---
 
-# 🔗 Navigation
+# 🧠 Responsible Agent Design
 
-### Course Repository
+A safer agent design follows these principles:
 
-[CPlusPlus-Application-Design](https://github.com/johnsaldivar/CPlusPlus-Application-Design)
+```text
+Least Privilege
+      │
+      ▼
+Read Only When Possible
+      │
+      ▼
+Validate Data
+      │
+      ▼
+Validate Agent Result
+      │
+      ▼
+Check Business Rules
+      │
+      ▼
+Require Approval for Sensitive Actions
+      │
+      ▼
+Log Actions
+      │
+      ▼
+Human Remains Accountable
+```
 
-### Developer
+The goal is not to remove people from the system. The goal is to automate
+repetitive work while preserving appropriate oversight.
 
+---
+
+# 🔗 Links
+
+**Developer**  
 [John Saldivar](https://github.com/johnsaldivar)
 
-### Modules
+**Course Repository**  
+[CPlusPlus-Application-Design](https://github.com/johnsaldivar/CPlusPlus-Application-Design)
 
-- ✅ [Module 01 — Development Environment Setup](./Module01-Setup/)
-- ✅ [Module 02 — Menus, Switch Case & Application Flow](./Module02-Variables/)
-- ✅ [Module 03 — Variables, Cin & Cout](./Module03-Datasets-Arrays-Pointers/)
-- ✅ [Module 04 — Datasets, Arrays & Pointers](./Module04-Functions-Headers/)
-- ✅ [Module 05 — Records, Headers & Functions](./Module05-Classes-Objects/)
-- ✅ [Module 06 — Creating Classes & Objects](./Module06-Records-Storage/)
-- ✅ [Module 07 — Security, Roles & Binary Search](./Module07-Security-Search/)
-- ✅ [Module 08 — Input Validation & Protecting Data](./Module08-Input-Validation/)
-- ✅ [Module 09 — Using AI to Expand Your Application](./Module09-AI-Application/)
-- ✅ [Module 10 — The Future of Application Development with AI](./Module10-Future-of-AI/)
-- ✅ [Module 11 — Showcase Your Application](./Module11-Application-Showcase/)
-- ✅ [Module 12 — C++ & AI](./Module12-Cpp-and-AI/)
-- ✅ [Module 13 — C++ Careers & Build Your Mini Project](./Module13-Careers-Mini-Project/)
-- ⏳ Module 14 — AI Agents — Upcoming
-- ⏳ Module 15 — Resources — Upcoming
-- 🎓 [Midway Project — Inventory Management System](./Midterm/)
+**Previous Module**  
+[Module 13 — C++ Careers & Build Your Mini Project](../Module13-Careers-Mini-Project/)
+
+**Next Module**  
+[Module 15](../Module15-Resources/)
 
 ---
 
@@ -2419,24 +885,16 @@ Development:   Active
 
 ## 📦 Inventory Manager
 
-### C++ Application Design
+### Module 14 — C++ & AI Agents
+
+**Inventory Operations AI Agent**
 
 **John Saldivar**
 
-![C++](https://img.shields.io/badge/C%2B%2B-Application%20Development-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Modules](https://img.shields.io/badge/Modules%20Completed-13%20of%2015-success?style=for-the-badge)
-![Latest](https://img.shields.io/badge/Latest%20Module-13-blue?style=for-the-badge)
-![AI](https://img.shields.io/badge/AI-Restock%20%2B%20Performance-purple?style=for-the-badge)
-![Midway](https://img.shields.io/badge/Midway%20Project-Complete-success?style=for-the-badge)
-![AI](https://img.shields.io/badge/AI-Modules%2009%20%26%2012-purple?style=for-the-badge)
-![Showcase](https://img.shields.io/badge/Showcase-Module%2011%20Complete-blueviolet?style=for-the-badge)
-![Mini%20Project](https://img.shields.io/badge/Mini%20Project-Module%2013%20Complete-success?style=for-the-badge)
-![Future](https://img.shields.io/badge/Module%2010-Future%20Plan%20Complete-purple?style=for-the-badge)
-![Search](https://img.shields.io/badge/Search-Binary%20Search-orange?style=for-the-badge)
-![Benchmark](https://img.shields.io/badge/Benchmark-250K%20Records-success?style=for-the-badge)
-![Showcase](https://img.shields.io/badge/Showcase-9%20Slides-blueviolet?style=for-the-badge)
-![Mini%20Project](https://img.shields.io/badge/Mini%20Project-Vehicle%20Maintenance-success?style=for-the-badge)
-![GitHub](https://img.shields.io/badge/Version%20Control-GitHub-181717?style=for-the-badge&logo=github)
+![C++](https://img.shields.io/badge/C%2B%2B-Agent%20Prototype-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Agent](https://img.shields.io/badge/AI%20Agent-Goal%20%2B%20Tools-purple?style=for-the-badge)
+![Oversight](https://img.shields.io/badge/Human%20Approval-Required-orange?style=for-the-badge)
+![Status](https://img.shields.io/badge/Module-Complete-success?style=for-the-badge)
 
 **Build → Test → Improve → Connect**
 
